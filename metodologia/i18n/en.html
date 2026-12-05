@@ -1,0 +1,102 @@
+
+    <h1>Methodology</h1>
+    <p class="pg-lead">A website documenting police misconduct must be able to show how it works. Here we explain what we publish, where it comes from, who writes it, how we check it, and how corrections are made when we make mistakes.</p>
+    <figure class="pg-figura"><img src="/graficos/expedientes.webp" width="1280" height="720" alt="Illustration: a stack of court files tied with a red ribbon" decoding="async"></figure>
+
+    <nav class="pg-toc" aria-label="On this page">
+      <p class="pg-toc-title">On this page</p>
+      <ol>
+        <li><a href="#criterio">What we document and what we do not</a></li>
+        <li><a href="#fuentes">Where the cases come from</a></li>
+        <li><a href="#redaccion">How they are written: AI and automated checks</a></li>
+        <li><a href="#estados">Procedural status</a></li>
+        <li><a href="#cobertura">What the figures do not show</a></li>
+        <li><a href="#nombres">Names and personal data</a></li>
+        <li><a href="#correcciones">Corrections and the right of rectification</a></li>
+        <li><a href="#datos">Open data</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="criterio">What we document and what we do not</h2>
+    <p>We document cases occurring in Spain in which <strong>an officer or a police force is the subject</strong> of allegedly illegal, abusive, or irregular conduct: torture and ill-treatment, excessive use of force, deaths in custody, sexual violence, racism, corruption and bribery, collaboration with criminal networks, forgery, unlawful detention, abusive administrative sanctions, breach of secrecy, internal harassment, and other similar conduct. All forces are included: Guardia Civil, Policía Nacional, Mossos d'Esquadra, Ertzaintza, Policía Foral, and local police forces.</p>
+    <p>We do not document:</p>
+    <ul>
+      <li>Proper police actions, operations, or arrests where the police are doing their job.</li>
+      <li>Cases in which the officer is the victim.</li>
+      <li>Events occurring outside Spain.</li>
+      <li>Rumours, allegations without an identifiable source, or social media posts that we have not been able to verify.</li>
+    </ul>
+    <p>Our interest lies not in isolated scandals but in the <strong>pattern</strong>: which behaviours recur, in which forces and locations, what happens afterwards in each case, and how many end up without resolution.</p>
+
+    <h2 id="fuentes">Where the cases come from</h2>
+    <ul>
+      <li><strong>Press.</strong> Most cases stem from published news items. Each entry links to the <strong>URL of the original media outlet</strong> that published it, not to aggregators or redirectors, so that anyone can verify the source.</li>
+      <li><strong>Judicial rulings.</strong> Published judgments and court orders (for instance, in the search portal of the Consejo General del Poder Judicial) and judgments of the European Court of Human Rights. These are the preferred source for establishing the procedural status of a case.</li>
+      <li><strong>Institutional and organisational reports</strong> (Defensor del Pueblo, European Committee for the Prevention of Torture, human rights organisations), which we use primarily for context.</li>
+      <li><strong>Tips from readers</strong> via <a href="/denuncia/">the reporting page</a>. A tip-off is a lead, never a publication: we only publish what we can verify with another source.</li>
+    </ul>
+    <p>A single case may feature in several news stories. We group them into a single entry and display a maximum of five main sources.</p>
+
+    <h2 id="redaccion">How they are written: AI and automated checks</h2>
+    <p>We prefer to be transparent: <strong>the first draft of each entry is written by an artificial intelligence model</strong> based on the full text of the original news article. We do it this way because the volume of cases is unmanageable by hand for a small project. The process is as follows:</p>
+    <ol>
+      <li><strong>Selection.</strong> A filter discards whatever does not meet the editorial criteria (for example, news stories in which the police act properly).</li>
+      <li><strong>Drafting.</strong> The AI drafts following strict instructions: exact procedural status, attribution of every serious fact (“according to the court order”, “according to the complaint”), presumption of innocence, and the defence version or that of the force where available.</li>
+      <li><strong>Audit.</strong> A second automated check compares the draft with the source and flags unsupported statements, doubtful procedural statuses, or personal data that should not appear.</li>
+      <li><strong>Publication with a warning.</strong> Since 26 November 2026, publication has been automated: no human reviews each entry before it goes live. What the audit clearly discards is not published. Entries raising doubts, or those that could not be drafted from the full text of the news article, are published with a visible warning on the entry itself, with the facts presented as alleged.</li>
+    </ol>
+    <p>Drafting instructions and the automated audit verify, among other things, that there is a reliable and identifiable source, that the facts appear in a court decision, official statement, or formal complaint with clear attribution, that the procedural status is the latest known, that no details of protected victims or minors appear, and that no officer is identified by name without a final conviction. The full list is available at <a href="/denuncia/#verificacion">how we verify</a>. These are automated checks and can fail: an entry may contain errors that no one has noticed yet.</p>
+    <p>AI can make mistakes, and so can we. That is why we have a <a href="#correcciones">corrections policy</a>.</p>
+
+    <h2 id="estados">Procedural status</h2>
+    <p>Each case displays its procedural status using the terminology of the Ley de Enjuiciamiento Criminal. <strong>Every person is innocent until proven guilty by a final conviction</strong> (art. 24.2 of the Constitution), and the labels are designed to reflect this.</p>
+    <dl class="pg-defs">
+      <dt>Under investigation</dt>
+      <dd>A court is conducting preliminary proceedings into the facts and the individual is listed as under investigation. It does not mean a crime has been committed: it means the facts are being checked.</dd>
+      <dt>Formally charged / accused</dt>
+      <dd>The judge has issued an indictment order or oral trial proceedings have opened with a formal accusation. There is no trial or sentence yet.</dd>
+      <dt>Convicted (non-final)</dt>
+      <dd>There is a conviction, but it can be appealed or is currently under appeal. It may be upheld, reduced, or overturned by a higher court. The presumption of innocence remains.</dd>
+      <dt class="pg-firme">Final conviction</dt>
+      <dd>Conviction against which no ordinary appeal lies. Only in this status do we state the facts without "alleged".</dd>
+      <dt>Acquitted</dt>
+      <dd>A court has issued an acquittal. If the case was on the website, the outcome is placed right at the top of the entry, not at the bottom.</dd>
+      <dt>Case dismissed</dt>
+      <dd>The court has agreed to dismiss (provisional or definitive dismissal) or archive the case. A provisional dismissal allows it to be reopened if new evidence emerges.</dd>
+      <dt>Pardoned</dt>
+      <dd>Following a conviction, the Government has granted a total or partial pardon of the sentence. A pardon does not erase the conviction: it remits serving the sentence, in whole or in part.</dd>
+      <dt>Disciplinary proceedings</dt>
+      <dd>Internal administrative process within the force, parallel to and distinct from criminal proceedings. A disciplinary sanction is not a criminal conviction.</dd>
+      <dt>No known updates</dt>
+      <dd>Cases in "under investigation" or "formally charged" status for which <strong>we know of no new milestone for more than 18 months</strong>. It does not mean the case remains open or that it is closed: it means we have found no information. We display the date of the last verification. If you know how it ended, <a href="/denuncia/">tell us about it</a>.</dd>
+    </dl>
+
+    <h2 id="cobertura">What the figures do not show</h2>
+    <blockquote>These figures reflect the cases we have been able to document from public sources, not the actual frequency of such conduct. Forces and regions with more local media coverage feature more prominently. We do not compare "corruption rates" between forces or regions. What we do show is what has happened in the cases that have come to light and how long they took, or did not take, to be resolved.</blockquote>
+    <p>Furthermore, the archive grows through the addition of older cases, not necessarily because there are more cases: annual counts do not indicate any trend. And violence that never reaches court or the press is, by definition, excluded from this data.</p>
+
+    <h2 id="nombres">Names and personal data</h2>
+    <ul>
+      <li><strong>We do not publish an officer's name</strong> unless there is a final conviction and public relevance (for example, a senior official). In all other cases, we use rank, force, and municipality: “an officer of the Policía Local of…”.</li>
+      <li>We do not publish data that would allow the identification of underage victims or victims of sexual violence.</li>
+      <li>We do not publish photos of identifiable officers without a source and usage rights, nor photographs of the events. Images in the entries are computer-generated illustrations and state so in their caption.</li>
+      <li>We never publish data concerning people who send us tips.</li>
+    </ul>
+
+    <h2 id="correcciones">Corrections and the right of rectification</h2>
+    <p>If an entry contains an error, is out of date, or the case ended in acquittal or dismissal, we want to know.</p>
+    <ul>
+      <li>Write to us at <a href="mailto:contacto@corrupcionpolicial.com">contacto@corrupcionpolicial.com</a> specifying the entry's web address, what is incorrect, and, if possible, providing a document or link as proof.</li>
+      <li><strong>We respond within a maximum of 72 hours.</strong></li>
+      <li>Corrections are displayed on the entry itself, along with the date. An outcome favourable to the person under investigation (acquittal, dismissal) is placed at the top, not at the end. Cases are not deleted: they are updated.</li>
+      <li>Anyone who considers themselves affected by inaccurate information that harms them may exercise the <strong>right of rectification</strong> regulated under <a href="https://www.boe.es/eli/es/lo/1984/03/26/2/con">Ley Orgánica 2/1984</a>. The law sets a deadline of seven calendar days from publication to send a written request to the outlet's editor; we also accommodate requests that arrive after that deadline.</li>
+    </ul>
+
+    <h2 id="datos">Open data</h2>
+    <p>The full dataset can be downloaded at <a href="/datos/">/datos/</a> (CSV and JSON) along with its field dictionary, under a <a href="https://creativecommons.org/licenses/by/4.0/deed.es">Creative Commons Attribution 4.0 (CC BY 4.0)</a> licence: you may reuse them for any purpose, including journalistic or academic use, provided you cite the source. The data comes with the same coverage caveats as this page.</p>
+
+    <h2 id="privacidad">Reader privacy</h2>
+    <p>We do not use cookies or advertising, nor do we share data with third parties. We count visits using <a href="https://www.goatcounter.com/">GoatCounter</a> hosted on our own server: it records page views, language, browser and operating system, screen size, approximate country or autonomous community, and referring website. We also aggregate data on how the website is used (how far people read, for how long, what is searched or filtered, which sources are consulted, what is downloaded or shared) to understand what is useful. None of this saves your IP address, assigns you an identifier, or enables tracking across visits. If your browser blocks the counter, the website works just the same.</p>
+
+    <p class="pg-revision">Last revision of this page: 28/11/2026.</p>
+  
