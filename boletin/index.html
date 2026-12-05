@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boletín Semanal — Corrupción Policial</title>
+  <meta name="description" content="Suscríbete al boletín semanal con los casos más leídos de corrupción policial en España.">
+  <link rel="stylesheet" href="/caso.css">
+  <script defer src="/metricas.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="container">
+      <a href="/" class="logo" aria-label="Inicio">Corrupción Policial</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="newsletter-section">
+      <h1>Boletín Semanal</h1>
+      <p class="lead">Recibe cada semana los casos de corrupción policial más leídos, directamente en tu correo.</p>
+
+      <div class="newsletter-cta">
+        <p>La suscripción se gestiona a través de nuestra API segura en Cloudflare Workers.</p>
+        <a href="https://corruptos-newsletter-api.robezzno.workers.dev/api/newsletter/subscribe" class="btn btn-primary" target="_blank" rel="noopener">
+          Suscribirme al boletín
+        </a>
+        <p class="form-note">El enlace abre el endpoint de suscripción (POST JSON: email, language). Sin spam. Solo un email a la semana. Puedes darte de baja en cualquier momento.</p>
+      </div>
+
+      <hr class="section-divider">
+
+      <h2>¿Qué recibirás?</h2>
+      <ul class="features">
+        <li>📰 Los 5 casos más leídos de la semana</li>
+        <li>🔗 Enlaces directos a cada caso completo</li>
+        <li>📊 Estado judicial y datos clave</li>
+        <li>🌐 En tu idioma (ES, EN, CA, EU, GL)</li>
+        <li>🔒 Sin cookies, sin tracking invasivo</li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 Corrupción Policial. <a href="/privacidad/">Privacidad</a> · <a href="/contacto/">Contacto</a></p>
+    </div>
+  </footer>
+</body>
+</html>
