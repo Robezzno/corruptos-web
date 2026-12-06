@@ -8,9 +8,6 @@
   <link rel="stylesheet" href="/caso.css">
   <script defer src="/metricas.js"></script>
   <style>
-    .newsletter-section { max-width: 600px; margin: 2rem auto; padding: 0 1rem; }
-    .newsletter-section h1 { margin-bottom: 0.5rem; }
-    .lead { color: var(--muted-color, #666); margin-bottom: 2rem; }
     .newsletter-form { display: flex; flex-direction: column; gap: 0.75rem; max-width: 400px; }
     .newsletter-form label { font-weight: 500; }
     .newsletter-form input[type="email"] { padding: 0.75rem; border: 1px solid var(--border-color, #ccc); border-radius: 4px; font-size: 1rem; }
@@ -19,13 +16,8 @@
     .newsletter-form .form-message { min-height: 1.5rem; font-size: 0.9rem; }
     .newsletter-form .form-message.success { color: var(--success-color, #28a745); }
     .newsletter-form .form-message.error { color: var(--error-color, #dc3545); }
-    .features { margin-top: 2rem; padding-left: 1.5rem; }
-    .features li { margin-bottom: 0.5rem; color: var(--text-color, #333); }
     .form-note { font-size: 0.85rem; color: var(--muted-color, #666); margin-top: 0.5rem; }
   </style>
-<script data-goatcounter="https://churflix.tailfab51b.ts.net/count" async src="/count.js"></script>
-<script defer src="/metricas.js"></script>
-<script defer src="https://churflix.tailfab51b.ts.net/script.js" data-website-id="792b9b87-9469-422f-b6ae-b1064cc70760" data-host-url="https://churflix.tailfab51b.ts.net"></script>
 </head>
 <body>
   <header>
@@ -39,7 +31,13 @@
       <p class="lead">Recibe cada semana los casos de corrupción policial más leídos, directamente en tu correo.</p>
 
       <div class="newsletter-cta">
-        {{NEWSLETTER_FORM}}
+        <form class="newsletter-form" id="newsletter-form" action="https://corruptos-newsletter-api.robezzno.workers.dev/api/newsletter/subscribe" method="POST">
+          <label for="email">Tu correo electrónico</label>
+          <input type="email" id="email" name="email" placeholder="tu@ejemplo.com" required autocomplete="email">
+          <input type="hidden" name="language" value="es">
+          <button type="submit" id="subscribe-btn">Suscribirme al boletín</button>
+          <div class="form-message" id="form-message" aria-live="polite"></div>
+        </form>
         <p class="form-note">Sin spam. Solo un email a la semana. Puedes darte de baja en cualquier momento.</p>
       </div>
 
@@ -60,6 +58,46 @@
       <p>&copy; 2024 Corrupción Policial. <a href="/privacidad/">Privacidad</a> · <a href="/contacto/">Contacto</a></p>
     </div>
   </footer>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const form = document.getElementById('newsletter-form');
+      const btn = document.getElementById('subscribe-btn');
+      const msg = document.getElementById('form-message');
 
+      form.addEventListener('submit', async function(e) {
+        e.preventDefault();
+        const email = form.email.value.trim();
+        if (!email) return;
+
+        btn.disabled = true;
+        btn.textContent = 'Suscribiendo...';
+        msg.textContent = '';
+        msg.className = 'form-message';
+
+        try {
+          const res = await fetch(form.action, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ email: email, language: 'es' })
+          });
+          const data = await res.json();
+          if (res.ok && data.ok) {
+            msg.textContent = '¡Suscripción confirmada! Revisa tu correo para confirmar.';
+            msg.classList.add('success');
+            form.reset();
+          } else {
+            msg.textContent = data.message || 'Error al suscribirse. Inténtalo de nuevo.';
+            msg.classList.add('error');
+          }
+        } catch (err) {
+          msg.textContent = 'Error de conexión. Inténtalo de nuevo más tarde.';
+          msg.classList.add('error');
+        } finally {
+          btn.disabled = false;
+          btn.textContent = 'Suscribirme al boletín';
+        }
+      });
+    });
+  </script>
 </body>
 </html>
