@@ -39,13 +39,7 @@
       <p class="lead">Recibe cada semana los casos de corrupción policial más leídos, directamente en tu correo.</p>
 
       <div class="newsletter-cta">
-        <form class="newsletter-form" id="newsletter-form" action="/api/newsletter/subscribe" method="POST">
-          <label for="email">Tu correo electrónico</label>
-          <input type="email" id="email" name="email" placeholder="tu@ejemplo.com" required autocomplete="email">
-          <input type="hidden" name="language" value="es">
-          <button type="submit" id="subscribe-btn">Suscribirme al boletín</button>
-          <div class="form-message" id="form-message" aria-live="polite"></div>
-        </form>
+        {{NEWSLETTER_FORM}}
         <p class="form-note">Sin spam. Solo un email a la semana. Puedes darte de baja en cualquier momento.</p>
       </div>
 
@@ -66,80 +60,6 @@
       <p>&copy; 2024 Corrupción Policial. <a href="/privacidad/">Privacidad</a> · <a href="/contacto/">Contacto</a></p>
     </div>
   </footer>
-<script>
-    document.addEventListener('DOMContentLoaded', function() {
-      const form = document.getElementById('newsletter-form');
-      if (!form) return;
-      const btn = document.getElementById('subscribe-btn');
-      const msg = document.getElementById('form-message');
-      const langInput = form.querySelector('input[name="language"]');
 
-      // Detectar idioma de la página
-      const pageLang = document.documentElement.lang || 'es';
-      if (langInput) langInput.value = pageLang;
-
-      // Adaptar textos al idioma
-      const labels = {
-        es: {
-          label: 'Tu correo electrónico',
-          placeholder: 'tu@ejemplo.com',
-          btn: 'Suscribirme al boletín',
-          btnSending: 'Suscribiendo...',
-          success: '¡Suscripción confirmada! Revisa tu correo para confirmar.',
-          error: 'Error al suscribirse. Inténtalo de nuevo.',
-          errorConn: 'Error de conexión. Inténtalo de nuevo más tarde.'
-        },
-        en: {
-          label: 'Your email address',
-          placeholder: 'you@example.com',
-          btn: 'Subscribe to newsletter',
-          btnSending: 'Subscribing...',
-          success: 'Subscription confirmed! Check your email to confirm.',
-          error: 'Error subscribing. Please try again.',
-          errorConn: 'Connection error. Please try again later.'
-        }
-      };
-      const t = labels[pageLang] || labels.es;
-      const label = form.querySelector('label[for="email"]');
-      const emailInput = form.querySelector('input[type="email"]');
-      if (label) label.textContent = t.label;
-      if (emailInput) emailInput.placeholder = t.placeholder;
-      if (btn) btn.textContent = t.btn;
-
-      form.addEventListener('submit', async function(e) {
-        e.preventDefault();
-        const email = form.email.value.trim();
-        if (!email) return;
-
-        btn.disabled = true;
-        btn.textContent = t.btnSending;
-        msg.textContent = '';
-        msg.className = 'form-message';
-
-        try {
-          const res = await fetch(form.action, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ email: email, language: pageLang })
-          });
-          const data = await res.json();
-          if (res.ok && data.ok) {
-            msg.textContent = t.success;
-            msg.classList.add('success');
-            form.reset();
-          } else {
-            msg.textContent = data.message || t.error;
-            msg.classList.add('error');
-          }
-        } catch (err) {
-          msg.textContent = t.errorConn;
-          msg.classList.add('error');
-        } finally {
-          btn.disabled = false;
-          btn.textContent = t.btn;
-        }
-      });
-    });
-  </script>
 </body>
 </html>
