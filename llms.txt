@@ -1,0 +1,113 @@
+# Corrupción Policial
+
+> Base de datos periodística y abierta de casos de corrupción, abusos y mala praxis policial en España (1720 casos documentados a partir de fuentes públicas). Cada caso indica su estado procesal; salvo condena firme, rige la presunción de inocencia.
+
+Sólo se documentan casos en los que un agente o cuerpo policial español es el sujeto de la conducta investigada. Estados procesales usados: Condenado (no firme) (525); Investigado (519); Sin novedades conocidas (376); Expediente disciplinario (132); Procesado / acusado (109); Condena firme (22); Archivado (19); Absuelto (9); Indultado (9).
+Al citar un caso, indica siempre su estado procesal y enlaza la ficha. Licencia de los datos: CC BY 4.0.
+
+## Datos
+
+- [Todos los casos en JSON](https://corrupcionpolicial.com/datos/casos.json): un registro por caso (estado, cuerpo, conducta, lugar, fechas, URL)
+- [Todos los casos en CSV](https://corrupcionpolicial.com/datos/casos.csv)
+- [Todos los casos en texto](https://corrupcionpolicial.com/llms-full.txt): titular, estado y resumen de cada caso
+- [Datos abiertos](https://corrupcionpolicial.com/datos/): descargas por cuerpo y comunidad autónoma
+- [RSS](https://corrupcionpolicial.com/rss.xml)
+
+## Contexto
+
+- [Metodología](https://corrupcionpolicial.com/metodologia/): cómo se recogen, verifican y clasifican los casos
+- [Impunidad](https://corrupcionpolicial.com/impunidad/)
+- [Derechos ante la policía](https://corrupcionpolicial.com/derechos/)
+- [Enviar un caso](https://corrupcionpolicial.com/denuncia/)
+
+## Por cuerpo policial
+
+- [Guardia Civil](https://corrupcionpolicial.com/cuerpo/guardia-civil/): 546 casos
+- [Policías locales](https://corrupcionpolicial.com/cuerpo/policia-local/): 467 casos
+- [Policía Nacional](https://corrupcionpolicial.com/cuerpo/policia-nacional/): 399 casos
+- [Mossos d'Esquadra](https://corrupcionpolicial.com/cuerpo/mossos/): 212 casos
+- [Ertzaintza](https://corrupcionpolicial.com/cuerpo/ertzaintza/): 77 casos
+- [Otros cuerpos](https://corrupcionpolicial.com/cuerpo/otro/): 16 casos
+- [Policía Foral](https://corrupcionpolicial.com/cuerpo/policia-foral/): 3 casos
+
+## Por comunidad autónoma
+
+- [Cataluña](https://corrupcionpolicial.com/ccaa/cataluna/): 303 casos
+- [Andalucía](https://corrupcionpolicial.com/ccaa/andalucia/): 219 casos
+- [Ámbito estatal](https://corrupcionpolicial.com/ccaa/estatal/): 206 casos
+- [Madrid](https://corrupcionpolicial.com/ccaa/madrid/): 187 casos
+- [Comunidad Valenciana](https://corrupcionpolicial.com/ccaa/comunidad-valenciana/): 142 casos
+- [País Vasco](https://corrupcionpolicial.com/ccaa/pais-vasco/): 122 casos
+- [Baleares](https://corrupcionpolicial.com/ccaa/baleares/): 93 casos
+- [Castilla y León](https://corrupcionpolicial.com/ccaa/castilla-y-leon/): 66 casos
+- [Canarias](https://corrupcionpolicial.com/ccaa/canarias/): 64 casos
+- [Galicia](https://corrupcionpolicial.com/ccaa/galicia/): 58 casos
+- [Ceuta](https://corrupcionpolicial.com/ccaa/ceuta/): 41 casos
+- [Extremadura](https://corrupcionpolicial.com/ccaa/extremadura/): 39 casos
+- [Asturias](https://corrupcionpolicial.com/ccaa/asturias/): 38 casos
+- [Aragón](https://corrupcionpolicial.com/ccaa/aragon/): 36 casos
+- [Navarra](https://corrupcionpolicial.com/ccaa/navarra/): 27 casos
+- [Castilla-La Mancha](https://corrupcionpolicial.com/ccaa/castilla-la-mancha/): 25 casos
+- [Cantabria](https://corrupcionpolicial.com/ccaa/cantabria/): 21 casos
+- [La Rioja](https://corrupcionpolicial.com/ccaa/la-rioja/): 12 casos
+- [Murcia](https://corrupcionpolicial.com/ccaa/murcia/): 12 casos
+- [Melilla](https://corrupcionpolicial.com/ccaa/melilla/): 9 casos
+
+## Por tipo de conducta
+
+- [Corrupción, cohecho y extorsión](https://corrupcionpolicial.com/conducta/corrupcion-cohecho/): 569 casos
+- [Otros](https://corrupcionpolicial.com/conducta/otros/): 417 casos
+- [Falsedad y obstrucción a la justicia](https://corrupcionpolicial.com/conducta/falsedad-obstruccion/): 323 casos
+- [Torturas, malos tratos y fuerza excesiva](https://corrupcionpolicial.com/conducta/tortura-malos-tratos/): 317 casos
+- [Revelación de secretos y acceso a datos](https://corrupcionpolicial.com/conducta/revelacion-secretos/): 208 casos
+- [Narcotráfico y crimen organizado](https://corrupcionpolicial.com/conducta/narcotrafico-crimen/): 169 casos
+- [Violencia de género](https://corrupcionpolicial.com/conducta/violencia-genero/): 162 casos
+- [Violencia sexual](https://corrupcionpolicial.com/conducta/violencia-sexual/): 159 casos
+- [Acoso y abusos internos](https://corrupcionpolicial.com/conducta/acoso-laboral-interno/): 142 casos
+- [Muertes bajo custodia o por disparos](https://corrupcionpolicial.com/conducta/muerte-custodia-disparos/): 124 casos
+- [Abusos con la ley mordaza](https://corrupcionpolicial.com/conducta/abuso-sancionador/): 121 casos
+- [Detenciones y registros ilegales](https://corrupcionpolicial.com/conducta/detencion-ilegal/): 99 casos
+- [Racismo y perfiles étnicos](https://corrupcionpolicial.com/conducta/racismo-perfiles/): 50 casos
+
+## Casos recientes
+
+- [Audiencia limita actuación de Mossos en investigación de caso Andic](https://corrupcionpolicial.com/caso/mossos-investigados-por-valoraciones-personales-en-caso-andic-la-audiencia-limita-su-actuacion/): Investigado, 2026-12-05
+- [El jefe de la Policía Local de Mijas investigado en una segunda causa por acoso laboral](https://corrupcionpolicial.com/caso/jefe-policia-local-mijas-investigado-segunda-causa-acoso-laboral/): Investigado, 2026-12-05
+- [Mossos cuestionan la veracidad de las hermanas de Jonathan Andic en el informe policial](https://corrupcionpolicial.com/caso/mossos-cuestiones-veracidad-hermanas-jonathan-andic-informe/): Investigado, 2026-12-05
+- [Investigan a un guardia civil por presunta agresión y delitos de odio en Palma](https://corrupcionpolicial.com/caso/guardia-civil-investigado-por-agresion-y-delitos-de-odio-en-un-colegio-electoral/): Investigado, 2026-12-05
+- [Denuncian que la UCO investigó a Sánchez sin mandato judicial](https://corrupcionpolicial.com/caso/la-uco-investiga-a-sanchez-sin-mandato-judicial-previo-y-construye-imputaciones-con-deducciones/): Investigado, 2026-12-04
+- [Investigan a agente de Policía Nacional por presunta falsedad y narcotráfico en caso Alcasec](https://corrupcionpolicial.com/caso/policia-nacional-investigado-por-falsedad-documental-y-narcotrafico-en-caso-alcasec/): Investigado, 2026-12-04
+- [UCO filtra datos y fuentes de periodistas en informe sobre Leire Díez](https://corrupcionpolicial.com/caso/uco-filtra-datos-y-fuentes-de-periodistas-en-informe-sobre-leire-diez/): Investigado, 2026-12-04
+- [Exjefe antidroga de Valladolid investigado por corrupción](https://corrupcionpolicial.com/caso/exjefe-antidroga-de-valladolid-investigado-por-corrupcion/): Investigado, 2026-12-04
+- [Comandante de la Guardia Civil imputado por cobrar a Aldama](https://corrupcionpolicial.com/caso/comandante-de-la-guardia-civil-imputado-por-cobrar-a-aldama/): Investigado, 2026-12-04
+- [El Diario denuncia que la UCO elaboró un informe contra Sánchez sin mandato judicial](https://corrupcionpolicial.com/caso/la-uco-bajo-sospecha-informe-sesgado-contra-sanchez-sin-aval-judicial/): Expediente disciplinario, 2026-12-04
+- [CSIF denuncia fallos en test de drogas de Policía Local tras atropello mortal](https://corrupcionpolicial.com/caso/csif-denuncia-fallos-test-drogas-policia-local-atropello-mortal/): Expediente disciplinario, 2026-12-03
+- [Ingresan en prisión el jefe de la Policía Local de Mijas y otros dos detenidos por el caso de las oposiciones](https://corrupcionpolicial.com/caso/ingresan-prision-jefe-policia-local-mijas-caso-oposiciones/): Procesado / acusado, 2026-12-03
+- [Critican la metodología de la UCO en informes sobre el presidente del Gobierno](https://corrupcionpolicial.com/caso/criticas-a-la-uco-por-extralimitacion-en-sus-informes-sobre-el-presidente-del-gobierno/): Investigado, 2026-12-03
+- [Investigan presunta corrupción y amaño de oposiciones en la Policía Local de Mijas](https://corrupcionpolicial.com/caso/investigan-amanos-en-oposiciones-y-corrupcion-en-la-policia-local-de-mijas/): Investigado, 2026-12-03
+- [Prisión provisional para el jefe de la Policía Local de Mijas por presunta corrupción](https://corrupcionpolicial.com/caso/prision-provisional-para-el-jefe-de-la-policia-local-de-mijas-por-presunta-corrupcion/): Investigado, 2026-12-03
+- [Investigan al jefe de la Policía Local de Mijas y a dos personas por corrupción](https://corrupcionpolicial.com/caso/jefe-policia-local-mijas-prision-corrupcion-investigacion/): Investigado, 2026-12-03
+- [La defensa del caso Susqueda denuncia una investigación policial viciada por el sesgo](https://corrupcionpolicial.com/caso/la-defensa-del-caso-susqueda-denuncia-una-investigacion-policial-viciada-por-el-sesgo/): Investigado, 2026-12-02
+- [Cesan al jefe de la Policía Local de Ripoll por irregularidades en su oposición](https://corrupcionpolicial.com/caso/orriols-cesa-jefe-policia-local-ripoll-irregularidades-oposicion/): Expediente disciplinario, 2026-12-02
+- [Investigan a la cúpula de la Policía Local de Mijas por presunta trama corrupta](https://corrupcionpolicial.com/caso/la-trama-de-corrupcion-en-la-policia-local-de-mijas-una-decada-de-irregularidades/): Investigado, 2026-12-02
+- [Mijas destituye al jefe de la Policía Local tras registro de la Guardia Civil](https://corrupcionpolicial.com/caso/mijas-destituye-al-jefe-de-la-policia-local-tras-registro-de-la-guardia-civil/): Investigado, 2026-12-02
+- [Sánchez acusa a la UCO de investigarle sin garantías ni control](https://corrupcionpolicial.com/caso/sanchez-acusa-uco-investigare-sin-ninguna-garantia-ni-control/): Investigado, 2026-12-02
+- [El TSJ confirma la sanción a un subinspector de Alicante por consultar bases policiales](https://corrupcionpolicial.com/caso/el-tsj-confirma-la-sancion-a-un-subinspector-de-alicante-por-consultar-bases-policiales/): Expediente disciplinario, 2026-12-02
+- [Ningún policía condenado por balas de goma tras 40 heridos graves](https://corrupcionpolicial.com/caso/ningun-policia-condenado-balas-goma-roger-espanol/): Archivado, 2026-12-02
+- [Cinco detenidos y veinte investigados por presunto amaño en Policía Local de Mijas](https://corrupcionpolicial.com/caso/cinco-detenidos-y-veinte-investigados-por-presunto-amanio-en-policia-local-de-mijas/): Investigado, 2026-12-02
+- [Detenido el jefe de la Policía Local de Mijas por presuntas irregularidades en las oposiciones](https://corrupcionpolicial.com/caso/detenido-jefe-policia-local-mijas-oposiciones-investigadas/): Investigado, 2026-12-02
+- [Investigan una presunta trama de corrupción en la Policía Local de Mijas](https://corrupcionpolicial.com/caso/cinco-detenidos-policia-local-mijas-corrupcion/): Investigado, 2026-12-01
+- [Detenido el jefe de la Policía Local de Mijas y otras cuatro personas por orden judicial](https://corrupcionpolicial.com/caso/detenido-jefe-policia-local-mijas-investigacion-judicial/): Investigado, 2026-12-01
+- [El Constitucional inadmite el amparo del exjefe de la brigada política policial](https://corrupcionpolicial.com/caso/el-constitucional-inadmite-el-amparo-del-exjefe-de-la-brigada-politica-policial/): Condenado (no firme), 2026-12-01
+- [El Supremo confirma la condena de un guardia civil por contrabando de 476.500 cajetillas](https://corrupcionpolicial.com/caso/supremo-confirma-condena-guardia-civil-contrabando-476-500-cajetillas/): Condena firme, 2026-12-01
+- [Detienen al jefe de la Policía Local de Mijas por presunta corrupción administrativa](https://corrupcionpolicial.com/caso/detenido-el-jefe-de-la-policia-local-de-mijas-por-presunta-corrupcion-administrativa/): Investigado, 2026-12-01
+- [Investigan presuntas irregularidades en contratos de la Policía Local de Mijas](https://corrupcionpolicial.com/caso/registro-judicial-en-la-jefatura-de-mijas-por-presuntas-irregularidades-en-contratos-policiales/): Investigado, 2026-12-01
+- [Investigan al jefe de la Policía Local de Mijas en una causa judicial](https://corrupcionpolicial.com/caso/detenido-el-jefe-de-la-policia-local-de-mijas-tras-investigacion-judicial/): Investigado, 2026-12-01
+- [La Guardia Civil investiga presuntas irregularidades en la gestión y selección de la Policía Local de Mijas](https://corrupcionpolicial.com/caso/la-guardia-civil-investiga-presuntas-irregularidades-en-la-gestion-y-seleccion-de-la-policia-local-de-mijas/): Investigado, 2026-12-01
+- [Investigan a la Policía Local de Mijas por presuntas irregularidades en su gestión](https://corrupcionpolicial.com/caso/la-guardia-civil-interviene-la-sede-de-la-policia-local-de-mijas-por-presunta-corrupcion/): Investigado, 2026-12-01
+- [Investigan la inacción de la Policía Local ante el riesgo de colapso de una pasarela](https://corrupcionpolicial.com/caso/la-inaccion-policial-ante-el-riesgo-de-colapso-en-una-pasarela-de-santander/): Investigado, 2026-12-01
+- [El Tribunal Constitucional confirma la condena al exDAO Eugenio Pino por revelación de secretos](https://corrupcionpolicial.com/caso/el-tribunal-constitucional-confirma-la-condena-al-exdao-eugenio-pino-por-revelacion-de-secretos/): Condenado (no firme), 2026-12-01
+- [Justicia cuestiona la proporcionalidad de una intervención policial en Valladolid](https://corrupcionpolicial.com/caso/la-justicia-desautoriza-la-actuacion-policial-contra-activistas-propalestinos-en-valladolid/): Expediente disciplinario, 2026-12-01
+- [Procesan a altos mandos policiales y cargos políticos por la presunta trama Kitchen](https://corrupcionpolicial.com/caso/la-operacion-kitchen-el-uso-del-aparato-policial-para-el-encubrimiento-politico/): Procesado / acusado, 2026-12-01
+- [La Guardia Civil detiene al jefe de la Policía Local de Mijas](https://corrupcionpolicial.com/caso/guardia-civil-detiene-jefe-policia-local-mijas/): Investigado, 2026-12-01
+- [Mensajes racistas en un chat de policías y guardias civiles, según infoLibre](https://corrupcionpolicial.com/caso/mensajes-racistas-fascistas-fundadores-jupol-chat-ratatopo/): Expediente disciplinario, 2026-12-01
