@@ -537,9 +537,78 @@ details.topbar-more[open] .topbar-menu { display: block; }
   .home .report-fab { display: none; }
 }
 
-@media print {
-  .topbar, .site-footer, .report-fab, .hero-search, .explorer-side { display: none !important; }
-  body { background: #fff; color: #000; }
+/* ─── newsletter form ─── */
+.newsletter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 480px;
+  margin-top: 1.5rem;
+}
+.newsletter-form label {
+  font-weight: 500;
+  font-size: 1rem;
+}
+.newsletter-form input[type="email"],
+.newsletter-form select {
+  min-height: 48px;
+  padding: 0 14px;
+  background: var(--surface);
+  color: var(--ink);
+  border: 0;
+  border-radius: 0;
+  font-size: 1.0625rem;
+}
+.newsletter-form input[type="email"]::placeholder {
+  color: var(--soft);
+}
+.newsletter-form select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23fff' stroke-width='2'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  padding-right: 40px;
+}
+.newsletter-form .checkbox-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 400;
+  cursor: pointer;
+}
+.newsletter-form .checkbox-label input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--accent);
+}
+.newsletter-form .checkbox-label a {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+.newsletter-form .btn {
+  margin-top: 0.5rem;
+  width: 100%;
+  max-width: 320px;
+}
+.newsletter-form .form-message {
+  min-height: 1.5rem;
+  font-size: 0.95rem;
+}
+.newsletter-form .form-message.success {
+  color: var(--teal);
+}
+.newsletter-form .form-message.error {
+  color: var(--red);
+}
+
+@media (max-width: 640px) {
+  .newsletter-form {
+    max-width: 100%;
+  }
+  .newsletter-form .btn {
+    max-width: 100%;
+  }
 }
 
 /* ════════════════════════════════════════════════════════════════

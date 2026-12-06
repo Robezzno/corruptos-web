@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boletín Semanal — Corrupción Policial</title>
+  <meta name="description" content="Suscríbete al boletín semanal con los casos más leídos de corrupción policial en España.">
+  <link rel="stylesheet" href="/caso.css">
+  <script defer src="/metricas.js"></script>
+  <style>
+    .newsletter-form { display: flex; flex-direction: column; gap: 0.75rem; max-width: 400px; }
+    .newsletter-form label { font-weight: 500; }
+    .newsletter-form input[type="email"] { padding: 0.75rem; border: 1px solid var(--border-color, #ccc); border-radius: 4px; font-size: 1rem; }
+    .newsletter-form button { padding: 0.75rem 1.5rem; background: var(--accent-color, #0066cc); color: white; border: none; border-radius: 4px; font-size: 1rem; cursor: pointer; }
+    .newsletter-form button:disabled { opacity: 0.6; cursor: not-allowed; }
+    .newsletter-form .form-message { min-height: 1.5rem; font-size: 0.9rem; }
+    .newsletter-form .form-message.success { color: var(--success-color, #28a745); }
+    .newsletter-form .form-message.error { color: var(--error-color, #dc3545); }
+    .form-note { font-size: 0.85rem; color: var(--muted-color, #666); margin-top: 0.5rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="container">
+      <a href="/" class="logo" aria-label="Inicio">Corrupción Policial</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="newsletter-section">
+      <h1>Boletín Semanal</h1>
+      <p class="lead">Recibe cada semana los casos de corrupción policial más leídos, directamente en tu correo.</p>
+
+      <div class="newsletter-cta">
+        <form class="newsletter-form" id="newsletter-form" action="https://churflix.tailfab51b.ts.net/subscribers" method="POST">
+          <label for="email">Tu correo electrónico</label>
+          <input type="email" id="email" name="email" placeholder="tu@ejemplo.com" required autocomplete="email">
+          <label for="language">Idioma</label>
+          <select id="language" name="language" required>
+            <option value="es">Español</option>
+            <option value="en">English</option>
+          </select>
+          <label class="checkbox-label">
+            <input type="checkbox" id="acceptance" name="acceptance" value="1" required>
+            <span>Acepto recibir el boletín y he leído la <a href="/privacidad/">política de privacidad</a></span>
+          </label>
+          <button type="submit" id="subscribe-btn">Suscribirme al boletín</button>
+          <div class="form-message" id="form-message" aria-live="polite"></div>
+        </form>
+        <p class="form-note">Sin spam. Solo un email a la semana. Puedes darte de baja en cualquier momento.</p>
+      </div>
+
+      <hr class="section-divider">
+
+      <h2>¿Qué recibirás?</h2>
+      <ul class="features">
+        <li>📰 Los 5 casos más leídos de la semana</li>
+        <li>🔗 Enlaces directos a cada caso completo</li>
+        <li>📊 Estado judicial y datos clave</li>
+        <li>🌐 En tu idioma (ES, EN, CA, EU, GL)</li>
+        <li>🔒 Sin cookies, sin tracking invasivo</li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 Corrupción Policial. <a href="/privacidad/">Privacidad</a> · <a href="/contacto/">Contacto</a></p>
+    </div>
+  </footer>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const form = document.getElementById('newsletter-form');
+      const btn = document.getElementById('subscribe-btn');
+      const msg = document.getElementById('form-message');
+
+      form.addEventListener('submit', async function(e) {
+        e.preventDefault();
+        const email = form.email.value.trim();
+        if (!email) return;
+
+        btn.disabled = true;
+        btn.textContent = 'Suscribiendo...';
+        msg.textContent = '';
+        msg.className = 'form-message';
+
+        try {
+          const res = await fetch(form.action, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ email: email, language: 'es' })
+          });
+          const data = await res.json();
+          if (res.ok && data.ok) {
+            msg.textContent = '¡Suscripción confirmada! Revisa tu correo para confirmar.';
+            msg.classList.add('success');
+            form.reset();
+          } else {
+            msg.textContent = data.message || 'Error al suscribirse. Inténtalo de nuevo.';
+            msg.classList.add('error');
+          }
+        } catch (err) {
+          msg.textContent = 'Error de conexión. Inténtalo de nuevo más tarde.';
+          msg.classList.add('error');
+        } finally {
+          btn.disabled = false;
+          btn.textContent = 'Suscribirme al boletín';
+        }
+      });
+    });
+  </script>
+</body>
+</html>

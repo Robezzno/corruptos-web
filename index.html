@@ -161,6 +161,21 @@
             <li><b id="h-investigados">—</b><span data-i18n="ledger-investigado-corto">En investigación</span></li>
             <li><b id="h-absueltos">—</b><span data-i18n="ledger-absuelto-corto">Absueltos o archivados</span></li>
           </ul>
+          <form class="newsletter-form" id="newsletter-form" action="https://churflix.tailfab51b.ts.net/subscribers" method="POST">
+            <label for="email">Tu correo electrónico</label>
+            <input type="email" id="email" name="email" placeholder="tu@ejemplo.com" required autocomplete="email">
+            <label for="language">Idioma</label>
+            <select id="language" name="language" required>
+              <option value="es">Español</option>
+              <option value="en">English</option>
+            </select>
+            <label class="checkbox-label">
+              <input type="checkbox" id="acceptance" name="acceptance" value="1" required>
+              <span>Acepto recibir el boletín y he leído la <a href="/privacidad/">política de privacidad</a></span>
+            </label>
+            <button type="submit" id="subscribe-btn">Suscribirme al boletín</button>
+            <div class="form-message" id="form-message" aria-live="polite"></div>
+          </form>
           <form class="hero-search" role="search" onsubmit="return app.heroSearch(event)">
             <label for="main-search-input" data-i18n="hero-search-label">Busca por ciudad, cuerpo o delito</label>
             <div class="hero-search-row">
