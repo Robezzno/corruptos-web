@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Confirmar suscripción — Corrupción Policial</title>
+  <meta name="description" content="Confirmar tu suscripción al boletín semanal de corrupción policial.">
+  <link rel="stylesheet" href="/caso.css">
+  <script defer src="/metricas.js"></script>
+  <style>
+    .newsletter-form { display: flex; flex-direction: column; gap: 0.75rem; max-width: 400px; }
+    .newsletter-form label { font-weight: 500; }
+    .newsletter-form input[type="email"] { padding: 0.75rem; border: 1px solid var(--border-color, #ccc); border-radius: 4px; font-size: 1rem; }
+    .newsletter-form input[type="text"] { padding: 0.75rem; border: 1px solid var(--border-color, #ccc); border-radius: 4px; font-size: 1rem; }
+    .newsletter-form button { padding: 0.75rem 1.5rem; background: var(--accent-color, #0066cc); color: white; border: none; border-radius: 4px; font-size: 1rem; cursor: pointer; }
+    .newsletter-form button:disabled { opacity: 0.6; cursor: not-allowed; }
+    .newsletter-form .form-message { min-height: 1.5rem; font-size: 0.9rem; }
+    .newsletter-form .form-message.success { color: var(--success-color, #28a745); }
+    .newsletter-form .form-message.error { color: var(--error-color, #dc3545); }
+    .form-note { font-size: 0.85rem; color: var(--muted-color, #666); margin-top: 0.5rem; }
+    .confirm-status { display: none; flex-direction: column; gap: 1rem; max-width: 400px; text-align: center; }
+    .confirm-status.show { display: flex; }
+    .confirm-status .icon { font-size: 3rem; }
+    .confirm-status .icon.success { color: var(--success-color, #28a745); }
+    .confirm-status .icon.error { color: var(--error-color, #dc3545); }
+    .confirm-status h2 { margin: 0; }
+    .confirm-status p { margin: 0; color: var(--muted-color, #666); }
+  </style>
+<script data-goatcounter="https://churflix.tailfab51b.ts.net/count" async src="/count.js"></script>
+<script defer src="/metricas.js"></script>
+<script defer src="https://churflix.tailfab51b.ts.net/script.js" data-website-id="792b9b87-9469-422f-b6ae-b1064cc70760" data-host-url="https://churflix.tailfab51b.ts.net"></script>
+</head>
+<body>
+  <header>
+    <nav class="container">
+      <a href="/" class="logo" aria-label="Inicio">Corrupción Policial</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="newsletter-section">
+      <h1>Confirmar suscripción</h1>
+      <p class="lead">Tu suscripción está casi lista. Confírmala haciendo clic en el botón.</p>
+
+      <div class="confirm-status" id="confirm-status" role="status" aria-live="polite">
+        <div class="icon" id="confirm-icon"></div>
+        <h2 id="confirm-title"></h2>
+        <p id="confirm-message"></p>
+      </div>
+
+      <div class="newsletter-cta" id="confirm-form" style="display: none;">
+        <form class="newsletter-form" id="confirm-form-element">
+          <input type="hidden" id="token" name="token">
+          <button type="submit" id="confirm-btn">Confirmar suscripción</button>
+          <div class="form-message" id="form-message" aria-live="polite"></div>
+        </form>
+        <p class="form-note">Si el enlace del email no funcionó, puedes confirmar manualmente aquí.</p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 Corrupción Policial. <a href="/privacidad/">Privacidad</a> · <a href="/contacto/">Contacto</a></p>
+    </div>
+  </footer>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const statusDiv = document.getElementById('confirm-status');
+      const iconDiv = document.getElementById('confirm-icon');
+      const titleDiv = document.getElementById('confirm-title');
+      const messageDiv = document.getElementById('confirm-message');
+      const formDiv = document.getElementById('confirm-form');
+      const form = document.getElementById('confirm-form-element');
+      const tokenInput = document.getElementById('token');
+      const btn = document.getElementById('confirm-btn');
+      const msg = document.getElementById('form-message');
+
+      // Obtener token de la URL
+      const urlParams = new URLSearchParams(window.location.search);
+      const token = urlParams.get('token');
+
+      if (!token) {
+        // Sin token: mostrar formulario para entrada manual
+        formDiv.style.display = 'block';
+        return;
+      }
+
+      // Con token: intentar confirmar automáticamente
+      confirmSubscription(token);
+
+      async function confirmSubscription(t) {
+        const workerUrl = 'https://corruptos-newsletter-api.robezzno.workers.dev/api/newsletter/confirm';
+        try {
+          const res = await fetch(workerUrl + '?token=' + encodeURIComponent(t));
+          const data = await res.json();
+          statusDiv.classList.add('show');
+          formDiv.style.display = 'none';
+          if (res.ok && data.ok) {
+            iconDiv.textContent = '✅';
+            iconDiv.className = 'icon success';
+            titleDiv.textContent = '¡Suscripción confirmada!';
+            messageDiv.textContent = data.message || 'Tu suscripción ha sido confirmada correctamente. Recibirás el próximo boletín.';
+          } else {
+            iconDiv.textContent = '❌';
+            iconDiv.className = 'icon error';
+            titleDiv.textContent = 'No se pudo confirmar';
+            messageDiv.textContent = data.error || data.message || 'El token es inválido o ha expirado.';
+            // Mostrar formulario para reintento manual
+            formDiv.style.display = 'block';
+            tokenInput.value = t;
+          }
+        } catch (err) {
+          statusDiv.classList.add('show');
+          iconDiv.textContent = '❌';
+          iconDiv.className = 'icon error';
+          titleDiv.textContent = 'Error de conexión';
+          messageDiv.textContent = 'No se pudo conectar con el servidor. Inténtalo de nuevo más tarde.';
+          formDiv.style.display = 'block';
+          tokenInput.value = t;
+        }
+      }
+
+      // Fallback manual (si el token falla o no viene en URL)
+      form.addEventListener('submit', async function(e) {
+        e.preventDefault();
+        const t = tokenInput.value.trim();
+        if (!t) return;
+
+        btn.disabled = true;
+        btn.textContent = 'Confirmando...';
+        msg.textContent = '';
+        msg.className = 'form-message';
+
+        await confirmSubscription(t);
+
+        btn.disabled = false;
+        btn.textContent = 'Confirmar suscripción';
+      });
+    });
+  </script>
+</body>
+</html>

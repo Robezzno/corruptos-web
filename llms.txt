@@ -1,0 +1,113 @@
+# Corrupción Policial
+
+> Base de datos periodística y abierta de casos de corrupción, abusos y mala praxis policial en España (1765 casos documentados a partir de fuentes públicas). Cada caso indica su estado procesal; salvo condena firme, rige la presunción de inocencia.
+
+Sólo se documentan casos en los que un agente o cuerpo policial español es el sujeto de la conducta investigada. Estados procesales usados: Investigado (538); Condenado (no firme) (537); Sin novedades conocidas (382); Expediente disciplinario (137); Procesado / acusado (108); Condena firme (23); Archivado (20); Absuelto (11); Indultado (9).
+Al citar un caso, indica siempre su estado procesal y enlaza la ficha. Licencia de los datos: CC BY 4.0.
+
+## Datos
+
+- [Todos los casos en JSON](https://corrupcionpolicial.com/datos/casos.json): un registro por caso (estado, cuerpo, conducta, lugar, fechas, URL)
+- [Todos los casos en CSV](https://corrupcionpolicial.com/datos/casos.csv)
+- [Todos los casos en texto](https://corrupcionpolicial.com/llms-full.txt): titular, estado y resumen de cada caso
+- [Datos abiertos](https://corrupcionpolicial.com/datos/): descargas por cuerpo y comunidad autónoma
+- [RSS](https://corrupcionpolicial.com/rss.xml)
+
+## Contexto
+
+- [Metodología](https://corrupcionpolicial.com/metodologia/): cómo se recogen, verifican y clasifican los casos
+- [Impunidad](https://corrupcionpolicial.com/impunidad/)
+- [Derechos ante la policía](https://corrupcionpolicial.com/derechos/)
+- [Enviar un caso](https://corrupcionpolicial.com/denuncia/)
+
+## Por cuerpo policial
+
+- [Guardia Civil](https://corrupcionpolicial.com/cuerpo/guardia-civil/): 560 casos
+- [Policías locales](https://corrupcionpolicial.com/cuerpo/policia-local/): 480 casos
+- [Policía Nacional](https://corrupcionpolicial.com/cuerpo/policia-nacional/): 409 casos
+- [Mossos d'Esquadra](https://corrupcionpolicial.com/cuerpo/mossos/): 218 casos
+- [Ertzaintza](https://corrupcionpolicial.com/cuerpo/ertzaintza/): 79 casos
+- [Otros cuerpos](https://corrupcionpolicial.com/cuerpo/otro/): 16 casos
+- [Policía Foral](https://corrupcionpolicial.com/cuerpo/policia-foral/): 3 casos
+
+## Por comunidad autónoma
+
+- [Cataluña](https://corrupcionpolicial.com/ccaa/cataluna/): 309 casos
+- [Andalucía](https://corrupcionpolicial.com/ccaa/andalucia/): 228 casos
+- [Ámbito estatal](https://corrupcionpolicial.com/ccaa/estatal/): 210 casos
+- [Madrid](https://corrupcionpolicial.com/ccaa/madrid/): 190 casos
+- [Comunidad Valenciana](https://corrupcionpolicial.com/ccaa/comunidad-valenciana/): 146 casos
+- [País Vasco](https://corrupcionpolicial.com/ccaa/pais-vasco/): 124 casos
+- [Baleares](https://corrupcionpolicial.com/ccaa/baleares/): 96 casos
+- [Castilla y León](https://corrupcionpolicial.com/ccaa/castilla-y-leon/): 68 casos
+- [Canarias](https://corrupcionpolicial.com/ccaa/canarias/): 65 casos
+- [Galicia](https://corrupcionpolicial.com/ccaa/galicia/): 63 casos
+- [Ceuta](https://corrupcionpolicial.com/ccaa/ceuta/): 41 casos
+- [Extremadura](https://corrupcionpolicial.com/ccaa/extremadura/): 39 casos
+- [Asturias](https://corrupcionpolicial.com/ccaa/asturias/): 38 casos
+- [Aragón](https://corrupcionpolicial.com/ccaa/aragon/): 37 casos
+- [Castilla-La Mancha](https://corrupcionpolicial.com/ccaa/castilla-la-mancha/): 29 casos
+- [Navarra](https://corrupcionpolicial.com/ccaa/navarra/): 27 casos
+- [Cantabria](https://corrupcionpolicial.com/ccaa/cantabria/): 22 casos
+- [La Rioja](https://corrupcionpolicial.com/ccaa/la-rioja/): 12 casos
+- [Murcia](https://corrupcionpolicial.com/ccaa/murcia/): 12 casos
+- [Melilla](https://corrupcionpolicial.com/ccaa/melilla/): 9 casos
+
+## Por tipo de conducta
+
+- [Corrupción, cohecho y extorsión](https://corrupcionpolicial.com/conducta/corrupcion-cohecho/): 578 casos
+- [Otros](https://corrupcionpolicial.com/conducta/otros/): 428 casos
+- [Falsedad y obstrucción a la justicia](https://corrupcionpolicial.com/conducta/falsedad-obstruccion/): 337 casos
+- [Torturas, malos tratos y fuerza excesiva](https://corrupcionpolicial.com/conducta/tortura-malos-tratos/): 325 casos
+- [Revelación de secretos y acceso a datos](https://corrupcionpolicial.com/conducta/revelacion-secretos/): 214 casos
+- [Narcotráfico y crimen organizado](https://corrupcionpolicial.com/conducta/narcotrafico-crimen/): 174 casos
+- [Violencia de género](https://corrupcionpolicial.com/conducta/violencia-genero/): 165 casos
+- [Violencia sexual](https://corrupcionpolicial.com/conducta/violencia-sexual/): 161 casos
+- [Acoso y abusos internos](https://corrupcionpolicial.com/conducta/acoso-laboral-interno/): 149 casos
+- [Abusos con la ley mordaza](https://corrupcionpolicial.com/conducta/abuso-sancionador/): 129 casos
+- [Muertes bajo custodia o por disparos](https://corrupcionpolicial.com/conducta/muerte-custodia-disparos/): 124 casos
+- [Detenciones y registros ilegales](https://corrupcionpolicial.com/conducta/detencion-ilegal/): 107 casos
+- [Racismo y perfiles étnicos](https://corrupcionpolicial.com/conducta/racismo-perfiles/): 51 casos
+
+## Casos recientes
+
+- [Vigo investiga a una inspectora jefa de la Policía Nacional por revelación de secretos](https://corrupcionpolicial.com/caso/vigo-investiga-inspectora-jefa-policia-nacional-revelacion-de-secretos/): Investigado, 2026-12-11
+- [El auto de Pedraz no reprocha que la UCO incluyera datos de periodistas](https://corrupcionpolicial.com/caso/auto-pedraz-no-reprocha-uco-datos-periodistas/): Investigado, 2026-12-11
+- [Investigan presunto control presidencial sobre operativo policial tras grabación de la UCO](https://corrupcionpolicial.com/caso/audio-revela-control-presidencial-operativo-policial-guerra-sucia/): Investigado, 2026-12-10
+- [La Guardia Civil apunta a cuatro mandos de la Policía Local de Mijas por presunto acoso laboral a un subordinado](https://corrupcionpolicial.com/caso/guardia-civil-investiga-mandos-policia-local-mijas-acoso-laboral/): Investigado, 2026-12-10
+- [La madre de un joven pide investigar a un guardia civil por presunta agresión](https://corrupcionpolicial.com/caso/madre-joven-herido-guardia-civil-jabugo-pide-investigar-agente/): Investigado, 2026-12-10
+- [Un joven de Rubí se querella contra dos mossos por desalojarle sin orden judicial](https://corrupcionpolicial.com/caso/un-joven-de-rubi-se-querella-contra-dos-mossos-por-desalojarle-sin-orden-judicial/): Investigado, 2026-12-10
+- [Inspectora jefa de la Policía Nacional en Vigo investigada por revelación de secretos y abuso de autoridad](https://corrupcionpolicial.com/caso/inspectora-jefa-policia-nacional-vigo-investigada-revelacion-secretos/): Investigado, 2026-12-10
+- [Casi 300 colectivos denuncian presunto espionaje policial al movimiento propalestino y piden asilo para Fergie Chambers](https://corrupcionpolicial.com/caso/casi-300-colectivos-denuncian-espionaje-policial-movimiento-propalestino-piden-asilo-fergie-chambers/): Investigado, 2026-12-10
+- [Alto mando de la Guardia Civil a juicio por violencia doméstica tras tres años de dilaciones](https://corrupcionpolicial.com/caso/teniente-coronel-guardia-civil-juicio-violencia-domestica-cantabria/): Procesado / acusado, 2026-12-09
+- [Condenan a teniente general de la Guardia Civil por cohecho y regalos de lujo a cambio de contratos](https://corrupcionpolicial.com/caso/condena-teniente-general-guardia-civil-cohecho-regalos-contratos/): Condenado (no firme), 2026-12-09
+- [Investigan a la UCO por presunto informe con conjeturas contra Sánchez](https://corrupcionpolicial.com/caso/uco-informe-conjeturas-pedro-sanchez-guardia-civil/): Investigado, 2026-12-09
+- [Exguardia civil a juicio por traficar cocaína en Baiona pese a condena previa](https://corrupcionpolicial.com/caso/exguardia-civil-juicio-trafico-cocaina-baiona-condena-previa/): Procesado / acusado, 2026-12-09
+- [Ex guardia civil de Baiona a juicio por tráfico de drogas tras diez compras mensuales a un cliente](https://corrupcionpolicial.com/caso/ex-guardia-civil-baiona-juicio-trafico-drogas/): Procesado / acusado, 2026-12-09
+- [Denuncia por irregularidades en oposiciones a Policía Local en Castilla y León: derechos fundamentales en entredicho](https://corrupcionpolicial.com/caso/denuncia-irregularidades-oposiciones-policia-local-castilla-leon/): Investigado, 2026-12-09
+- [Escrutinio a fallos policiales y seguridad ilegal en Mítika](https://corrupcionpolicial.com/caso/muerte-kerman-villate-fallos-policiales-mitika-vitoria/): Expediente disciplinario, 2026-12-09
+- [Investigan al comandante Villalba por presunto acceso a información reservada en el 'caso Koldo'](https://corrupcionpolicial.com/caso/villalba-admite-informacion-inalcanzable-aldama-caso-koldo/): Investigado, 2026-12-09
+- [Mijas suspende oposiciones de la Policía Local y amplía a 15 años la investigación judicial por corrupción en la selección de personal](https://corrupcionpolicial.com/caso/mijas-suspende-oposiciones-policia-local-amplia-investigacion-2011-corrupcion/): Investigado, 2026-12-09
+- [Siete altos cargos de Interior investigados por corrupción y abusos al finalizar la era Marlaska](https://corrupcionpolicial.com/caso/siete-altos-cargos-interior-investigados-corrupcion-abusos-marlaska/): Investigado, 2026-12-08
+- [La UCO remite al juez Pedraz un atestado que sugiere investigar a Pedro Sánchez](https://corrupcionpolicial.com/caso/la-uco-atribuye-responsabilidades-penales-en-un-atestado-enviado-al-juez-santiago-pedraz/): Investigado, 2026-12-08
+- [Investigan a mossos por presunta connivencia en la protección de Puigdemont](https://corrupcionpolicial.com/caso/mossos-16-agentes-elite-proteccion-puigdemont-investigado-fuga/): Investigado, 2026-12-08
+- [Guardia Civil sancionado por acoso tras burlas persistentes con el apodo 'Bob Esponja' en Valencia](https://corrupcionpolicial.com/caso/guardia-civil-sancionado-acoso-bob-esponja-valencia/): Expediente disciplinario, 2026-12-08
+- [Policía local de Mijas condenado a cinco años de cárcel por detención ilegal y falsa denuncia](https://corrupcionpolicial.com/caso/policia-local-mijas-condenado-detencion-ilegal-repartidor/): Condena firme, 2026-12-08
+- [Investigan presunta implicación de Rajoy en operaciones policiales irregulares del 'caso Tándem'](https://corrupcionpolicial.com/caso/inaccion-fiscal-y-judicial-ante-indicios-rajoy-cloacas-policiales/): Investigado, 2026-12-08
+- [Exmosso d'Esquadra a judici per presumpades agressions sexuals a la seva fillastra després de sedar-la](https://corrupcionpolicial.com/caso/exmosso-manresa-juicio-abuso-sexual-hijastra-sedacion/): Procesado / acusado, 2026-12-08
+- [Agente de la Policía Nacional detenido en Palma por estafa y falsedad documental](https://corrupcionpolicial.com/caso/agente-policia-nacional-detenido-palma-estafa-falsedad-documental/): Investigado, 2026-12-08
+- [Polémico altercado con un guardia civil fuera de servicio en Huelva: versiones enfrentadas y posibles abusos](https://corrupcionpolicial.com/caso/investigacion-altercado-guardia-civil-jabugo-huelva-abusos/): Procesado / acusado, 2026-12-08
+- [Un mosso procesado por la fuga de Puigdemont dirigirá su nueva escolta](https://corrupcionpolicial.com/caso/un-mosso-procesado-por-la-fuga-de-puigdemont-dirigira-su-nueva-escolta/): Procesado / acusado, 2026-12-07
+- [Audiencia de Tenerife anula parte de condena por falta de intérprete a conductor](https://corrupcionpolicial.com/caso/audiencia-tenerife-anula-parte-condena-falta-intprete-conductor/): Expediente disciplinario, 2026-12-07
+- [Policía suspendido por fuerza excesiva en Aranjuez: el Supremo confirma sanción mínima](https://corrupcionpolicial.com/caso/policia-suspendido-fuerza-excesiva-aranjuez-supremo-confirma-sancion/): Expediente disciplinario, 2026-12-07
+- [El Tribunal Supremo sanciona a un policía por fuerza excesiva, pero descarta detención ilegal](https://corrupcionpolicial.com/caso/tribunal-supremo-sanciona-policia-fuerza-excesiva-descarta-detencion-ilegal/): Condenado (no firme), 2026-12-07
+- [Sindicatos policiales denuncian uso de 'esquiroles' en la Media Maratón de Córdoba](https://corrupcionpolicial.com/caso/sindicatos-policiales-denuncian-esquiroles-media-maraton-cordoba/): Investigado, 2026-12-07
+- [Marlaska abandona Interior en medio de investigaciones por presuntas irregularidades policiales](https://corrupcionpolicial.com/caso/marlaska-abandona-interior-investigaciones-irregularidades-policiales/): Investigado, 2026-12-07
+- [Investigan contratos millonarios de la Policía a empresa vinculada al director general con fondos UE](https://corrupcionpolicial.com/caso/policia-nacional-adjudico-17-millones-fondos-ue-empresa-director-general/): Investigado, 2026-12-07
+- [Condenado un policía de Manises por agredir a un detenido en sentencia no firme](https://corrupcionpolicial.com/caso/policia-local-manises-condenado-agresion-detenido-esposado/): Condenado (no firme), 2026-12-07
+- [Policía local de Manises condenado_no_firme por presuntas agresiones a vecino sin mascarilla](https://corrupcionpolicial.com/caso/policia-local-manises-condenado-violencia-mascarilla/): Condenado (no firme), 2026-12-06
+- [Denuncian un informe de la UCO para blindar la impunidad en Kitchen](https://corrupcionpolicial.com/caso/uco-informe-ciencia-ficcion-caso-kitchen-impunidad/): Investigado, 2026-12-06
+- [Audiencia limita actuación de Mossos en investigación de caso Andic](https://corrupcionpolicial.com/caso/mossos-investigados-por-valoraciones-personales-en-caso-andic-la-audiencia-limita-su-actuacion/): Investigado, 2026-12-05
+- [El jefe de la Policía Local de Mijas investigado en una segunda causa por acoso laboral](https://corrupcionpolicial.com/caso/jefe-policia-local-mijas-investigado-segunda-causa-acoso-laboral/): Investigado, 2026-12-05
+- [Mossos cuestionan la veracidad de las hermanas de Jonathan Andic en el informe policial](https://corrupcionpolicial.com/caso/mossos-cuestiones-veracidad-hermanas-jonathan-andic-informe/): Investigado, 2026-12-05
+- [Investigan a un guardia civil por presunta agresión y delitos de odio en Palma](https://corrupcionpolicial.com/caso/guardia-civil-investigado-por-agresion-y-delitos-de-odio-en-un-colegio-electoral/): Investigado, 2026-12-05
