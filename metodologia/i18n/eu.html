@@ -1,0 +1,102 @@
+
+    <h1>Metodologia</h1>
+    <p class="pg-lead">Polizia-abusuak dokumentatzen dituen webgune batek nola lan egiten duen erakutsi behar du. Hemen azaltzen dugu zer argitaratzen dugun, nondik ateratzen den, nork idazten duen, nola egiaztatzen dugun eta nola zuzentzen den oker gaudenean.</p>
+    <figure class="pg-figura"><img src="/graficos/expedientes.webp" width="1280" height="720" alt="Irudia: zinta gorri batez lotutako espediente judizialen pila bat" decoding="async"></figure>
+
+    <nav class="pg-toc" aria-label="Orri honetan">
+      <p class="pg-toc-title">Orri honetan</p>
+      <ol>
+        <li><a href="#criterio">Zer dokumentatzen dugun eta zer ez</a></li>
+        <li><a href="#fuentes">Nondik ateratzen diren kasuak</a></li>
+        <li><a href="#redaccion">Nola idazten diren: IA eta kontrol automatikoak</a></li>
+        <li><a href="#estados">Egoera prozesalak</a></li>
+        <li><a href="#cobertura">Zenbakiek esaten ez dutena</a></li>
+        <li><a href="#nombres">Izenak eta datu pertsonalak</a></li>
+        <li><a href="#correcciones">Zuzenketak eta zuzentzeko eskubidea</a></li>
+        <li><a href="#datos">Datu irekiak</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="criterio">Zer dokumentatzen dugun eta zer ez</h2>
+    <p>Espainian gertatutako kasuak dokumentatzen ditugu, non <strong>agente bat edo polizia-gorputz bat den</strong> ustezko legez kanpoko jokabide, abusu edo erregulartasunik ezaren subjektua: torturak eta tratu txarrak, indarraren gehiegizko erabilera, zainpean izandako heriotzak, sexu-indarkeria, arrazakeria, ustelkeria eta cohechoa, sare kriminalekiko lankidetza, faltsutasuna, legez kanpoko atxiloketak, zigor-abusuak, sekretuak agertzea, barne-jazarpena eta antzeko beste jokabide batzuk. Gorputz guztiak sartzen dira: Guardia Civil, Policía Nacional, Mossos d'Esquadra, Ertzaintza, Policía Foral eta udaltzaingoak.</p>
+    <p>Ez ditugu dokumentatzen:</p>
+    <ul>
+      <li>Polizia-jarduera zuzenak, poliziak bere lana egiten duen operazioak edo atxiloketak.</li>
+      <li>Agentea biktima den kasuak.</li>
+      <li>Espainiatik kanpo gertatutako gertaerak.</li>
+      <li>Zurrumurruak, iturri identifikagarririk gabeko akusazioak edo kontrastatu ezin izan ditugun sareetako argitalpenak.</li>
+    </ul>
+    <p>Interesatzen zaiguna ez da eskandalu isolatua, <strong>patroia</strong> baizik: zer jokabide errepikatzen diren, zein gorputz eta lekutan, zer gertatzen den ondoren kasu bakoitzarekin eta zenbat amaitzen diren erantzunik gabe.</p>
+
+    <h2 id="fuentes">Nondik ateratzen diren kasuak</h2>
+    <ul>
+      <li><strong>Prentsa.</strong> Kasu gehienak argitaratutako albisteetatik datoz. Fitxa bakoitzak argitaratu zuen <strong>jatorrizko hedabidearen URL-ra</strong> estekatzen du, ez agregatzaile edo birbideratzaileetara, edonork iturria egiaztatu ahal izan dezan.</li>
+      <li><strong>Ebazpen judizialak.</strong> Argitaratutako epaiak eta autoak (adibidez, Consejo General del Poder Judicial-en bilatzailean) eta Giza Eskubideen Europako Auzitegiaren epaiak. Kasu baten egoera prozesala finkatzeko iturri hobetsia dira.</li>
+      <li><strong>Erakundeen eta antolakundeen txostenak</strong> (Defensor del Pueblo, Tortura Prebenitzeko Europako Batzordea, giza eskubideen erakundeak), batez ere testuingururako erabiltzen ditugunak.</li>
+      <li><strong>Irakurleen oharrak</strong> <a href="/denuncia/">salaketa-orriaren</a> bidez. Ohar bat indizio bat da, inoiz ez argitalpen bat: beste iturri batekin egiaztatu dezakeguna bakarrik argitaratzen da.</li>
+    </ul>
+    <p>Kasu bera hainbat albistetan ager daiteke. Fitxa bakar batean taldekatzen ditugu eta gehienez ere bost iturri nagusi erakusten ditugu.</p>
+
+    <h2 id="redaccion">Nola idazten diren: IA eta kontrol automatikoak</h2>
+    <p>Nahiago dugu argi esatea: <strong>fitxa bakoitzaren lehen zirriborroa adimen artifizialeko eredu batek idazten du</strong> jatorrizko albistearen testu osoan oinarrituta. Horrela egiten dugu kasu-bolumena eskuz kudeaezina delako proiektu txiki batentzat. Prozesua hau da:</p>
+    <ol>
+      <li><strong>Hautaketa.</strong> Iragazki batek irizpide editoriala betetzen ez duena baztertzen du (adibidez, poliziak zuzen jarduten duen albisteak).</li>
+      <li><strong>Zirriborroa.</strong> IA-k agindu zorrotzekin idazten du: egoera prozesal zehatza, gertaera larri bakoitzaren atribuzioa («autoaren arabera», «salaketaren arabera»), inozentzia-presuntzioa eta defentsaren edo gorputzaren bertsioa, jasota dagoenean.</li>
+      <li><strong>Auditoria.</strong> Bigarren berrikuspen automatiko batek zirriborroa iturriarekin alderatzen du eta babesik gabeko baieztapenak, egoera prozesal zalantzagarriak edo agertu beharko ez luketen datu pertsonalak markatzen ditu.</li>
+      <li><strong>Argitalpena abisuarekin.</strong> 2026ko azaroaren 26az geroztik argitalpena automatikoa da: inork ez du fitxa bakoitza berrikusten atera baino lehen. Auditoriak argi baztertzen duena ez da argitaratzen. Zalantzak uzten dituna eta albistearen testu osotik abiatuta idatzi ezin izan dena fitxan bertan ikusteko moduko abisu batekin argitaratzen da, eta gertaerak ustezko gisa.</li>
+    </ol>
+    <p>Idazketa-aginduek eta auditoria automatikoak egiaztatzen dute, besteak beste, iturri fidagarri eta identifikagarri bat dagoela, gertaera ebazpen batean, ohar ofizial batean edo atribuzio argia duen salaketa formal batean jasota dagoela, egoera prozesala ezagutzen den azkena dela, babestutako biktimen eta adingabeen daturik ez dela agertzen eta agenterik ez dagoela bere izenez identifikatuta kondena firmorik gabe. Zerrenda osoa <a href="/denuncia/#verificacion">nola egiaztatzen dugun</a> atalean dago. Kontrol automatikoak dira eta huts egin dezakete: fitxa batek oraindik inork ikusi ez dituen akatsak izan ditzake.</p>
+    <p>IA oker daiteke, eta gu ere bai. Horregatik dago <a href="#correcciones">zuzenketa-politika</a>.</p>
+
+    <h2 id="estados">Egoera prozesalak</h2>
+    <p>Kasu bakoitzak bere egoera prozesala erakusten du Ley de Enjuiciamiento Criminal legearen terminologiarekin. <strong>Pertsona orok inozentea izaten jarraitzen du kondena-epai firmo bat ez dagoen bitartean</strong> (art. 24 CE), eta etiketa hauek hori ikusteko pentsatuta daude.</p>
+    <dl class="pg-defs">
+      <dt>Ikertua</dt>
+      <dd>Epaitegi bat gertaerei buruzko izapideak bideratzen ari da eta pertsona ikertu gisa agertzen da. Ez du esan nahi delitua egin duenik: egiaztatzen ari dela esan nahi du.</dd>
+      <dt>Prozesatua / akusatua</dt>
+      <dd>Epaileak prozesatze-autoa eman du edo ahozko epaiketa ireki da akusazio formal batekin. Oraindik ez dago epaiketarik ez epairik.</dd>
+      <dt>Kondenatua (ez-firmoa)</dt>
+      <dd>Kondena-epai bat dago, baina errekurritu daiteke edo errekurrituta dago. Goi-auzitegi batean berretsi, murriztu edo bertan behera utz daiteke. Inozentzia-presuntzioari eusten zaio.</dd>
+      <dt class="pg-firme">Kondena firmoa</dt>
+      <dd>Ohiko errekurtsorik kabitzen ez zaion kondena-epaia. Egoera honetan bakarrik baieztatzen ditugu gertaerak «ustezko» hitzik gabe.</dd>
+      <dt>Absolbitua</dt>
+      <dd>Auzitegi batek absoluzio-epaia eman du. Kasua webgunean bazegoen, amaiera fitxaren goialdean jartzen da, ez oinean.</dd>
+      <dt>Artxibatua</dt>
+      <dd>Epaitegiak sobreseimendua (behin-behinekoa edo librea) edo auziaren artxiboa erabaki du. Behin-behineko artxibo bati esker berriro ireki daiteke indizio berriak agertzen badira.</dd>
+      <dt>Indultatua</dt>
+      <dd>Kondena baten ondoren, Gobernuak zigorraren osoko edo zatiko indultua eman du. Indultuak ez du kondena ezabatzen: hori betetzea barkatzen du, osorik edo zati batean.</dd>
+      <dt>Diziplina-espedientea</dt>
+      <dd>Gorputzaren barne-bide administratiboa, zigor-bidearekiko paraleloa eta harengandik ezberdina. Diziplina-zigor bat ez da zigor-kondena bat.</dd>
+      <dt>Ezagututako berritasunik gabe</dt>
+      <dd>«Ikertua» edo «prozesatua» egoeran dauden kasuak, non <strong>18 hilabete baino gehiagoan mugarri berririk ezagutzen ez dugun</strong>. Ez du esan nahi kasuak zabalik jarraitzen duenik, ezta itxita dagoenik ere: informaziorik aurkitu ez dugula esan nahi du. Azken egiaztapenaren data erakusten dugu. Nola amaitu zen badakizu, <a href="/denuncia/">esan guri</a>.</dd>
+    </dl>
+
+    <h2 id="cobertura">Zenbakiek esaten ez dutena</h2>
+    <blockquote>Zenbaki hauek iturri publikoetatik abiatuta dokumentatu ahal izan ditugun kasuak islatzen dituzte, ez jokabideen benetako maiztasuna. Tokiko prentsa gehiago duten gorputzak eta lurraldeak gehiago agertzen dira. Ez ditugu gorputzen edo eskualdeen arteko «ustelkeria-tasak» alderatzen. Erakusten duguna zera da: zer gertatu den argitara atera diren kasuetan eta zenbat denbora behar izan duten —edo ez— ebazteko.</blockquote>
+    <p>Gainera, artxiboa kasu zaharrak sartzeagatik hazten da, ez nekerik kasu gehiago dagoelako: urteko zenbaketek ez dute inolako joerarik adierazten. Eta inoiz epaiketara edo prentsara iristen ez den indarkeria, definizioz, datu hauetatik kanpo geratzen da.</p>
+
+    <h2 id="nombres">Izenak eta datu pertsonalak</h2>
+    <ul>
+      <li><strong>Ez dugu agente baten izena argitaratzen</strong>, kondena firmoa eta garrantzi publikoa dagoenean izan ezik (adibidez, kargu altu bat). Gainerako kasuetan kargua, gorputza eta udalerria erabiltzen ditugu: «...ko Udaltzaingoko agente bat».</li>
+      <li>Ez dugu adingabeko biktimak edo sexu-indarkeriaren biktimak identifikatzea ahalbidetzen duen daturik argitaratzen.</li>
+      <li>Ez dugu argitaratzen iturririk eta erabilera-eskubiderik gabeko agente identifikagarrien argazkirik, ezta gertaeren argazkirik ere. Fitxetako irudiak ordenagailuz sortutako ilustrazioak dira eta euren oinean adierazten da.</li>
+      <li>Inoiz ez ditugu argitaratzen oharrak bidaltzen dizkiguten pertsonen datuak.</li>
+    </ul>
+
+    <h2 id="correcciones">Zuzenketak eta zuzentzeko eskubidea</h2>
+    <p>Fitxa batek akats bat badu, zaharkituta badago edo kasua absoluzioan edo artxiboan amaitu bada, jakin nahi dugu.</p>
+    <ul>
+      <li>Idatziguzu <a href="mailto:contacto@corrupcionpolicial.com">contacto@corrupcionpolicial.com</a> helbidera fitxaren helbidea, zer den okerra eta, ahal bada, hori ziurtatzen duen dokumentu edo esteka bat adieraziz.</li>
+      <li><strong>Gehienez ere 72 orduko epean erantzuten dugu.</strong></li>
+      <li>Zuzenketak fitxan bertan ikusten dira, datarekin. Ikertutako pertsonaren aldeko amaiera bat (absoluzioa, artxiboa) goian jartzen da, ez amaieran. Kasuak ez dira ezabatzen: eguneratu egiten dira.</li>
+      <li>Okerreko informazio batek kalte egiten diola uste duenak <a href="https://www.boe.es/eli/es/lo/1984/03/26/2/con">Ley Orgánica 2/1984</a> legean araututako <strong>zuzentzeko eskubidea</strong> erabil dezake. Legeak zazpi egun naturaleko epea ezartzen du argitaratzen denetik idatzia hedabideko zuzendariari bidaltzeko; guk ondoren iristen diren eskaerei ere erantzuten diegu.</li>
+    </ul>
+
+    <h2 id="datos">Datu irekiak</h2>
+    <p>Kasu guztien multzoa <a href="/datos/">/datos/</a> atalean deskarga daiteke (CSV eta JSON) bere eremuen hiztegiarekin, <a href="https://creativecommons.org/licenses/by/4.0/deed.es">Creative Commons Atribución 4.0 (CC BY 4.0)</a> lizentziapean: edozein xedetarako berrerabil ditzakezu, baita kazetaritza edo akademikorako ere, iturria aipatuz. Datuek orri honen estaldura-ohartarazpen berak dituzte.</p>
+
+    <h2 id="privacidad">Irakurtzen gaituenaren pribatutasuna</h2>
+    <p>Ez dugu cookierik edo publizitaterik erabiltzen, ezta hirugarrenekin daturik partekatzen ere. Bisitak gure ekipoan bertan ostatutako <a href="https://www.goatcounter.com/">GoatCounter</a>-ekin zenbatzen ditugu: ikusitako orria, hizkuntza, nabigatzailea eta sistema, pantailaren tamaina, gutxigorabeherako herrialdea edo erkidegoa eta jatorrizko webgunea erregistratzen ditu. Era berean, modu gehituan zenbatzen dugu webgunea nola erabiltzen den (noraino irakurtzen den, zenbat denbora, zer bilatzen edo iragazten den, zer iturri kontsultatzen diren, zer deskargatzen edo partekatzen den) zer den erabilgarria jakiteko. Horietako ezerk ez du zure IP helbidea gordetzen, ez dizu identifikatzailerik esleitzen eta ez du bisiten artean jarraitzea ahalbidetzen. Zure nabigatzaileak kontagailua blokeatzen badu, webguneak berdin funtzionatzen du.</p>
+
+    <p class="pg-revision">Orri honen azken berrikuspena: 28/11/2026.</p>
+  

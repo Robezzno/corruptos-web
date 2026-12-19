@@ -1,0 +1,73 @@
+# Informe de mayo de 2026
+
+> 52 casos de actuaciones policiales irregulares documentados en España en mayo de 2026; el cuerpo con más casos fue Policía Nacional (24) y la conducta más repetida, «Corrupción, cohecho y extorsión» (11). 3 con condena firme o indulto.
+
+## Por estado procesal
+
+- Investigado: 16
+- Procesado / acusado: 5
+- Condenado (no firme): 25
+- Condena firme: 3
+- Absuelto: 1
+- Expediente disciplinario: 2
+
+Estas cifras reflejan los casos que hemos podido documentar a partir de fuentes públicas, no la frecuencia real de las conductas. Los cuerpos y territorios con más prensa local aparecen más. No comparamos «tasas de corrupción» entre cuerpos ni regiones: mostramos qué ha pasado en los casos que han llegado a la luz y cuánto han tardado, o no, en resolverse.
+
+## Casos (52)
+
+- 2026-05-30 · Condenado (no firme) · Policía Nacional · Valencia, Comunidad Valenciana — [Condenado policía por estafar a su seguro con una moto robada fingida](https://corrupcionpolicial.com/caso/condenado-policia-por-estafar-su-seguro-con-una-moto-robada-fingida/)
+- 2026-05-29 · Condenado (no firme) · Policía Nacional · Torrent, Valencia, Comunidad Valenciana — [Policía Nacional Condenado por Fingir Robo de Moto para Estafar Seguro](https://corrupcionpolicial.com/caso/policia-nacional-condenado-por-fingir-robo-de-moto-para-estafar-seguro/)
+- 2026-05-28 · Condenado (no firme) · Otros cuerpos · Castilla y León — [Condenan a un año de cárcel a un funcionario de prisiones por torturas](https://corrupcionpolicial.com/caso/condena-un-ano-carcel-funcionario-prisiones-torturas/)
+- 2026-05-27 · Investigado · Guardia Civil · Andalucía — [Un capitán de la Guardia Civil investigado en el caso Leire Díez fue asesor de María Gámez](https://corrupcionpolicial.com/caso/capitan-guardia-civil-caso-leire-diez-asesor-exdirectora/)
+- 2026-05-27 · Investigado · Guardia Civil · Castilla-La Mancha — [Investigado un capitán de la Guardia Civil en varios casos de presunta corrupción](https://corrupcionpolicial.com/caso/capitan-guardia-civil-sanchez-yepes-imputado-corrupcion/)
+- 2026-05-26 · Condenado (no firme) · Guardia Civil · Castilla y León — [El Supremo absuelve a un guardia civil y recorta a la mitad la condena del mando agresor](https://corrupcionpolicial.com/caso/supremo-absuelve-guardia-civil-recorta-condena-mando-agresor/)
+- 2026-05-26 · Investigado · Policías locales · Torrejón de Ardoz, Madrid — [Imputado un segundo policía municipal de Madrid por la muerte de Abderrahim Akkouh](https://corrupcionpolicial.com/caso/imputado-segundo-policia-municipal-madrid-muerte-abderrahim-akkouh-torrejon/)
+- 2026-05-26 · Investigado · Policía Nacional · Madrid — [Investigan al jefe de la Policía en Canarias por presuntos favores a una trama](https://corrupcionpolicial.com/caso/investigan-jefe-policia-canarias-favores-trama-empresarial/)
+- 2026-05-26 · Investigado · Policía Nacional · Canarias — [JUPOL exige la destitución del jefe superior de la Policía de Canarias por su implicación en el caso Plus Ultra](https://corrupcionpolicial.com/caso/jupol-exige-destitucion-jefe-policia-canarias-caso-plus-ultra/)
+- 2026-05-24 · Expediente disciplinario · Ertzaintza · Bilbao, Bizkaia, País Vasco — [Miles marchan en Bilbao contra la actuación de la Ertzaintza hacia la Flotilla a Gaza](https://corrupcionpolicial.com/caso/manifestacion-bilbao-condena-ertzaintza-flotilla-gaza/)
+- 2026-05-23 · Investigado · Ertzaintza · País Vasco — [Viento Sur denuncia represión de la Ertzaintza a activistas de la flotilla Sumud](https://corrupcionpolicial.com/caso/viento-sur-denuncia-represion-ertzaintza-flotilla-sumud/)
+- 2026-05-23 · Investigado · Ertzaintza · País Vasco — [EH Bildu, Sumar y Podemos Euskadi denuncian a la Ertzaintza por su actuación contra la Flotilla](https://corrupcionpolicial.com/caso/eh-bildu-sumar-y-podemos-euskadi-denuncian-a-la-ertzaintza-por-su-actuacion-contra-la-flotilla/)
+- 2026-05-22 · Investigado · Mossos d'Esquadra · Figueres, Girona, Cataluña — [Los Mossos descartaron riesgo grave antes del asesinato de una mujer en Figueres](https://corrupcionpolicial.com/caso/mossos-descartaron-riesgo-grave-asesinato-figueres/)
+- 2026-05-19 · Investigado · Guardia Civil · Mos, Galicia — [Denuncian uso excesivo de la fuerza de antidisturbios en protesta propalestina en Mos](https://corrupcionpolicial.com/caso/denuncia-exceso-fuerza-antidisturbios-protesta-mos-galicia/)
+- 2026-05-18 · Condenado (no firme) · Policías locales · Burgos, Castilla y León — [Condenan a seis meses de cárcel a un policía local de Burgos por falsedad documental](https://corrupcionpolicial.com/caso/policia-local-burgos-condenado-seis-meses-carcel-falsedad-documental/)
+- 2026-05-18 · Condenado (no firme) · Policías locales · Burgos, Castilla y León — [Condenan a un policía local de Burgos por falsear un curso para lograr una bolsa de horas](https://corrupcionpolicial.com/caso/condenado-policia-local-burgos-falsear-curso-bolsa-horas/)
+- 2026-05-17 · Procesado / acusado · Policía Nacional · La Rioja — [Villarejo equipara Kitchen con Operación Cataluña para eludir responsabilidad](https://corrupcionpolicial.com/caso/villarejo-equipara-kitchen-con-operacion-cataluna-para-eludir-responsabilidad/)
+- 2026-05-17 · Procesado / acusado · Policía Nacional · La Rioja — [El juicio por la Operación Kitchen destapa la presunta financiación opaca de la 'Operación Cataluña'](https://corrupcionpolicial.com/caso/villarejo-garcia-castano-revelan-financiacion-opaca-operacion-cataluna/)
+- 2026-05-17 · Procesado / acusado · Policía Nacional · Cataluña — [Comisario jubilado vincula Operación Kitchen con 'Operación Cataluña'](https://corrupcionpolicial.com/caso/comisario-jubilado-vincula-operacion-kitchen-con-operacion-cataluna/)
+- 2026-05-17 · Procesado / acusado · Policía Nacional · Madrid — [Juicio en la Audiencia Nacional por el presunto uso ilícito de fondos reservados](https://corrupcionpolicial.com/caso/la-operacion-cataluna-y-el-uso-de-fondos-reservados-el-sistema-bajo-sospecha/)
+- 2026-05-16 · Investigado · Policías locales · Granadilla de Abona, Santa Cruz de Tenerife, Canarias — [La justicia investiga al jefe de la Policía Local de Granadilla por acoso sexual y laboral](https://corrupcionpolicial.com/caso/granadilla-jefe-policia-local-investigado-acoso-sexual-laboral/)
+- 2026-05-15 · Condenado (no firme) · Guardia Civil · Ámbito estatal — [Un guardia civil, condenado no firme a cuatro años por filtrar secretos](https://corrupcionpolicial.com/caso/condenan-cuatro-anos-guardia-civil-filtrar-secretos-cunado/)
+- 2026-05-14 · Condenado (no firme) · Policía Nacional · San Bartolomé de Tirajana, Las Palmas, Canarias — [Condenado un inspector de Policía Nacional por usar bases de datos secretas para planear un robo en Gran Canaria](https://corrupcionpolicial.com/caso/condenado-inspector-policia-nacional-bases-datos-robo-salobre/)
+- 2026-05-14 · Investigado · Policía Nacional · Granada, Andalucía — [Detenido un policía nacional suspendido por intentar presuntamente drogar a una mujer en Granada](https://corrupcionpolicial.com/caso/detenido-policia-nacional-suspendido-intentar-drogar-mujer-granada/)
+- 2026-05-14 · Absuelto · Policías locales · Siero, Asturias — [Juicio por presunto acoso del jefe de la Policía Local de Siero a un agente](https://corrupcionpolicial.com/caso/juicio-preso-acoso-jefe-policia-local-siero-agente/)
+- 2026-05-13 · Condenado (no firme) · Guardia Civil · Sevilla, Andalucía — [Condenan a un guardia civil por vender datos de Tráfico a su excuñado, pendiente de recurso](https://corrupcionpolicial.com/caso/guardia-civil-condenado-por-vender-datos-de-trafico-a-su-excuado/)
+- 2026-05-13 · Condenado (no firme) · Policía Nacional · Cáceres, Extremadura — [Policía condenado por homicidio imprudente tras carrusel judicial](https://corrupcionpolicial.com/caso/policia-condenado-homicidio-imprudente-carrusel-judicial/)
+- 2026-05-13 · Condenado (no firme) · Policía Nacional · Cáceres, Extremadura — [Policía condenado por muerte de recluso fugado; alega ruina y suicidio](https://corrupcionpolicial.com/caso/policia-condenado-muerte-recluso-fugado-alega-ruina-suicidio/)
+- 2026-05-13 · Condenado (no firme) · Policía Nacional · Cáceres, Extremadura — [Agente policial condenado por homicidio imprudente tras sentencia del Supremo](https://corrupcionpolicial.com/caso/agente-policial-condenado-homicidio-imprudente-supremo/)
+- 2026-05-13 · Condena firme · Policía Nacional · Cáceres, Extremadura — [La Audiencia Provincial condena al policía que mató a un preso fugado en Cáceres](https://corrupcionpolicial.com/caso/condenado-tras-absolucion-policia-nacional-mato-preso-fugado-caceres/)
+- 2026-05-13 · Condenado (no firme) · Guardia Civil · Andalucía — [Recurren la condena a un guardia civil por presunta filtración de datos de Tráfico](https://corrupcionpolicial.com/caso/recurren-condena-guardia-civil-venta-datos-trafico-excunado/)
+- 2026-05-13 · Investigado · Mossos d'Esquadra · Barcelona, Cataluña — [La Audiencia de Barcelona obliga a investigar el uso de gas pimienta por los Mossos contra manifestantes pacíficos](https://corrupcionpolicial.com/caso/mossos-investigados-gas-pimienta-sants-barcelona/)
+- 2026-05-12 · Condenado (no firme) · Policía Nacional · Cáceres, Extremadura — [El Supremo condena a un policía nacional por matar a un fugado en Cáceres](https://corrupcionpolicial.com/caso/el-supremo-condena-a-un-policia-nacional-por-matar-a-un-fugado-en-caceres/)
+- 2026-05-12 · Investigado · Policía Nacional · Comunidad Valenciana — [La Audiencia Nacional mantiene imputado al exjefe de la UDEF por 20 millones ocultos](https://corrupcionpolicial.com/caso/audiencia-nacional-mantiene-imputado-exjefe-udef-20-millones-ocultos/)
+- 2026-05-12 · Condenado (no firme) · Guardia Civil · Sevilla, Andalucía — [La Audiencia de Sevilla condena a un guardia civil a cuatro años por filtrar datos de vehículos](https://corrupcionpolicial.com/caso/guardia-civil-condenado-cuatro-anos-filtrar-datos-vehiculos-sevilla/)
+- 2026-05-12 · Condenado (no firme) · Policía Nacional · Cáceres, Extremadura — [Policía Nacional condenado por homicidio imprudente recauda fondos para indemnización](https://corrupcionpolicial.com/caso/policia-nacional-condenado-homicidio-imprudente-recauda-fondos-indemnizacion/)
+- 2026-05-12 · Investigado · Policía Nacional · Madrid — [La Audiencia Nacional revoca el procesamiento del exjefe de la UDEF pero mantiene su imputación](https://corrupcionpolicial.com/caso/audiencia-nacional-revoca-procesamiento-exjefe-udef-mantiene-imputado/)
+- 2026-05-12 · Condenado (no firme) · Policía Nacional · Cáceres, Extremadura — [Condenado en firme un policía nacional por matar de un tiro a un preso fugado en Cáceres](https://corrupcionpolicial.com/caso/condenado-en-firme-policia-nacional-matar-disparo-preso-fugado-caceres/)
+- 2026-05-12 · Condenado (no firme) · Policía Nacional · Cáceres, Extremadura — [Policía condenado por matar a un preso recauda fondos para pagar multa millonaria](https://corrupcionpolicial.com/caso/policia-condenado-matar-preso-recauda-fondos-pagar-multa-millonaria/)
+- 2026-05-12 · Condenado (no firme) · Policía Nacional · Cáceres, Extremadura — [Campaña corporativa para respaldar al policía condenado por matar a un preso fugado](https://corrupcionpolicial.com/caso/campana-corporativa-policia-condenado-matar-preso-fugado-caceres/)
+- 2026-05-12 · Condenado (no firme) · Guardia Civil · Sevilla, Andalucía — [Guardia Civil condenado por filtrar datos de matrículas a su cuñado](https://corrupcionpolicial.com/caso/guardia-civil-condenado-filtrar-datos-matriculas-cunado/)
+- 2026-05-12 · Condenado (no firme) · Guardia Civil · Andalucía — [Condenan a cuatro años de prisión a un guardia civil por filtrar datos de tráfico a su excuñado](https://corrupcionpolicial.com/caso/condenan-cuatro-anos-guardia-civil-filtrar-datos-trafico-excunado/)
+- 2026-05-12 · Condena firme · Policía Nacional · Cáceres, Extremadura — [Condena firme del Supremo a un policía por matar a un preso en Cáceres](https://corrupcionpolicial.com/caso/condena-firme-policia-matar-preso-fugado-caceres/)
+- 2026-05-12 · Condena firme · Ertzaintza · Hernani, Gipuzkoa, País Vasco — [Cuestionan la confesión de un detenido tras la intervención de un mando policial condenado](https://corrupcionpolicial.com/caso/cuestionan-la-confesion-de-un-detenido-tras-la-intervencion-de-un-mando-policial-condenado/)
+- 2026-05-12 · Condenado (no firme) · Guardia Civil · Sevilla, Andalucía — [Condenan a un guardia civil en Sevilla por cohecho y revelación de secretos](https://corrupcionpolicial.com/caso/condenado-un-guardia-civil-en-sevilla-por-vender-datos-protegidos-a-un-detective/)
+- 2026-05-06 · Procesado / acusado · Ertzaintza · Vitoria-Gasteiz, Álava, País Vasco — [El juicio revela que la Ertzaintza rebajó el riesgo VioGen de Maialen al retirar la denuncia](https://corrupcionpolicial.com/caso/ertzaintza-rebajo-riesgo-maialen-viogen-retirada-denuncia/)
+- 2026-05-06 · Investigado · Policías locales · Bilbao, Bizkaia, País Vasco — [Detenido un policía municipal de Bilbao por agredir a su pareja](https://corrupcionpolicial.com/caso/detenido-policia-municipal-bilbao-agredir-pareja/)
+- 2026-05-06 · Investigado · Policía Nacional · Madrid — [Investigan si un escolta policial de Ayuso filtró datos de periodistas a su gabinete](https://corrupcionpolicial.com/caso/investigan-escolta-policial-ayuso-filtro-datos-periodistas-gabinete/)
+- 2026-05-05 · Condenado (no firme) · Policía Nacional · Madrid — [Condenan a tres años y medio de cárcel al comisario Villarejo por el caso Dina](https://corrupcionpolicial.com/caso/comisario-villarejo-condenado-tres-anos-medio-carcel-caso-dina/)
+- 2026-05-04 · Condenado (no firme) · Mossos d'Esquadra · Cataluña — [Un mosso, condenado no firme por narcotráfico, señalado como informante de la Guardia Civil](https://corrupcionpolicial.com/caso/condenan-agente-mossos-narcotrafico-espionaje-guardia-civil/)
+- 2026-05-03 · Expediente disciplinario · Guardia Civil · Ámbito estatal — [La Guardia Civil pierde el pleito con un agente por la evaluación de riesgos de su puesto](https://corrupcionpolicial.com/caso/guardia-civil-pleitea-agente-evaluacion-riesgos-pierde/)
+- 2026-05-03 · Condenado (no firme) · Mossos d'Esquadra · Lleida, Cataluña — [Un mosso condenado en primera instancia por narcotráfico, testigo protegido clave contra el procés](https://corrupcionpolicial.com/caso/mosso-condenado-narcotrafico-testigo-protegido-proces/)
+
+---
+
+Página: https://corrupcionpolicial.com/informe/2026-05/ · Editor: Corrupción Policial · Textos CC BY-SA 4.0, datos CC BY 4.0 · Guía para asistentes de IA: https://corrupcionpolicial.com/llms.txt

@@ -1,0 +1,64 @@
+# Sip-An pide ceses en la Policía Local de Motril por un presunto «grupo criminal»
+
+> Estado procesal: **Investigado**. Un juzgado investiga los hechos. No hay acusación formal ni juicio: rige la presunción de inocencia. Mientras no haya condena firme, los hechos son presuntos.
+
+- Ficha: https://corrupcionpolicial.com/caso/sip-an-pide-ceses-policia-local-motril-grupo-criminal/
+- Fecha de la noticia: 2025-11-10
+- Publicado aquí: 2026-12-19
+- Cuerpo: Policías locales
+- Conducta: Narcotráfico y crimen organizado, Corrupción, cohecho y extorsión
+- Lugar: Motril, Granada, Andalucía
+
+## Resumen
+
+El sindicato SIP-AN ha exigido a la alcaldesa de Motril, Ana Agudo, que no «proteja» —según denuncia el propio sindicato— al presunto «grupo criminal» investigado en la Policía Local, que cese a los agentes implicados y que deje también su cargo la propia regidora, según publica El Independiente de Granada. Frente a esas acusaciones, no consta en el material consultado respuesta alguna del Ayuntamiento, identificación de los agentes investigados ni detalle del cauce judicial o disciplinario seguido hasta la fecha.
+
+## Cronología procesal
+
+- 2025-11-10: Solo consta la noticia de esta fecha. No hemos comprobado novedades posteriores.
+
+## Relato
+
+El sindicato SIP-AN ha lanzado contra la alcaldesa de Motril, Ana Agudo, un requerimiento público de enorme gravedad institucional: que deje de «proteger», en palabras textuales recogidas por El Independiente de Granada, al presunto «grupo criminal» investigado en el seno de la Policía Local de este municipio de la costa granadina, y que cese a los agentes implicados. La demanda sindical no se detiene ahí: según el titular del medio provincial, la organización pide también el cese de la propia regidora. El comunicado, difundido el 10 de noviembre de 2025, retrata una guerra declaredada dentro de la casa: uno de los sindicatos que representa a los propios agentes acusa públicamente a la cabeza municipal de amparar a una fracción de la plantilla investigada a la que califica de presunto grupo criminal, sin que conste en lo conocido resolución judicial alguna que avale todavía esa etiqueta. No consta, igualmente, cuántos agentes están investigados ni desde cuándo.
+
+Sobre el procedimiento, lo publicado no permite precisar la fase exacta: no consta si existe pieza judicial en un juzgado de instrucción, si se ha incoado expediente disciplinario en el Ayuntamiento o si ambas vías corren en paralelo, que es el cauce habitual cuando se investiga a policías locales. Tampoco consta, según la información disponible, qué delitos concretos se atribuyen al grupo ni qué medidas cautelares —suspensión provisional de funciones, cambio de destino, retirada de credenciales— se han adoptado. Es relevante subrayar que el término «grupo criminal» no procede, en lo aquí documentado, de un tribunal: es la calificación sindical, recogida por el medio. Y la potestad disciplinaria sobre los policías locales corresponde, en regla, al propio consistorio, de modo que quien conduce el expediente depurador es precisamente la alcaldesa a la que el sindicato reclama apartarse: Motril concentra en la misma figura la jefatura real del cuerpo y el mando de su eventual fiscalización.
+
+Los derechos fundamentales en juego operan en doble plano. Si los hechos atribuidos a los investigados se confirmaran, quedarían dislocados los artículos 9.3 y 14 de la Constitución —interdicción de la arbitrariedad e igualdad ante la ley—, el artículo 24 en su garantía de tutela judicial efectiva e imparcialidad, y el mandato del artículo 104, que reserva a las Fuerzas y Cuerpos de Seguridad la misión de proteger los derechos de los ciudadanos: unos agentes investigados por operar como grupo cerrado al margen de la ley destruyen por dentro la garantía que deben prestar por fuera. Pero el discurso sindical obliga también a recordar la otra cara del espejo: los agentes señalados gozan de presunción de inocencia (artículo 24.2 CE y artículo 6.2 del Convenio Europeo de Derechos Humanos). El Tribunal Europeo de Derechos Humanos ha sostenido que la difusión pública de calificaciones antes de sentencia puede dañar la reputación de la persona señalada, de modo que la palabra «criminal» es hoy, más que un hecho probado, una tesis en disputa que solo un tribunal podrá cerrar.
+
+El marco es una costa convertida en corredor prioritario del narcotráfico, donde la Fiscalía General del Estado ha advertido reiteradamente, en sus memorias anuales, del esfuerzo de las redes por comprar, filtrar o neutralizar a los agentes que patrullan el litoral. La Policía Local —fuerza municipal, con menor blindaje orgánico que Policía Nacional o Guardia Civil— ha sido históricamente la más expuesta a esa penetración: procedimientos en municipios del litoral andaluz han acabado con agentes imputados o condenados por cohecho, revelación de secretos o integración en tramas dedicadas al tráfico de drogas, según recogen de modo recurrente las resoluciones judiciales y la prensa provincial. Que el conflicto estalle en Motril, con la Costa Tropical bajo presión policial constante, no ocurre en un vacío: ocurre en un mapa donde la infiltración de las bandas nas deja de ser hipótesis para ser doctrina fiscal. Cada caso municipal nuevo debe leerse sobre esa trama de fondo, no como episodio aislado.
+
+Aquí reside el núcleo del escándalo. Las policías locales carecen, en la práctica, de control externo permanente: no disponen de un equivalente a Asuntos Internos de la Policía Nacional ni a la Inspección de Servicios de la Guardia Civil, y su depuración descansa en la potestad disciplinaria del alcalde o la alcaldesa y en la eventual judicialización. Cuando un sindicato afirma que la primera autoridad municipal «protege» al grupo investigado, el mecanismo de control no aparece simplemente deteriorado: aparece capturado, porque el expediente disciplinario pendería de quien, según la denuncia, forma parte del problema. No consta que el Ayuntamiento haya hecho pública la existencia de un expediente, suspendido cautelarmente a los señalados, solicitado apoyo externo o convocado comisión informativa; ese silencio documental, en un caso de esta gravedad, es en sí mismo un dato: significa que la única información accesible para la ciudadanía proviene de una parte interesada y del trabajo de prensa, no de la institución responsable.
+
+El material consultado no recoge versión alguna del Ayuntamiento de Motril: ni rectificación, ni justificación, ni anuncio de medidas por parte de Ana Agudo o de su equipo de gobierno. Tampoco consta la voz de los agentes investigados, de sus letrados ni del resto de organizaciones sindicales presentes en la plantilla, elementos que un relato completo exigiría. Esta ausencia tiene doble lectura. La primera, procesal: nadie está obligado a declarar mientras se investiga, y la prudencia jurídica puede aconsejar silencio. La segunda, republicana: un consistorio bajo la acusación sindical y pública de escudar a un presunto grupo criminal en su propia policía está obligado a más que callar, empezando por acreditar con hechos que el cauce disciplinario se tramita con independencia plena. Mientras eso no ocurra, la narrativa oficial es, sencillamente, la nada.
+
+Si las tesis sindicales acabaran probándose judicialmente, el catálogo aplicable es amplio: los artículos 507 y 570 bis del Código Penal (organización criminal, con agravantes específicas para funcionarios), los delitos de cohecho (artículo 419 y siguientes), revelación de secretos (artículos 413 y siguientes), prevaricación (artículo 446 y siguientes) y tráfico de influencias (artículo 428). La jurisprudencia del TEDH añade una obligación estructural: los Estados deben asegurar investigaciones eficaces e independientes cuando integrantes de fuerzas públicas puedan estar implicados en ilícitos graves, doctrina derivada de los artículos 2 y 3 del Convenio. Organismos como el CPT o el Defensor del Pueblo han advertido en sus informes de los déficits de supervisión en los ámbitos donde la disciplina depende de la autoridad política local. La ley existe; lo que Motril pone sobre la mesa es si se aplica cuando estorba a quien debe aplicarla.
+
+El impacto en Motril es doble: institucional y de calle. Una plantilla señalada por uno de sus propios sindicatos queda dividida y deslegitimada de partida; la vecindad costera, que convive con la presión de las redes narco, ve sometida a interrogación la única garantía cotidiana que un municipio puede ofrecer: un policía municipal creíble. No consta reacción de los grupos municipales de la oposición, de asociaciones vecinales ni de otros sindicatos, y esa ausencia también pesa: con estos registros, la expectativa mínima de la ciudadanía debería ser una declaración formal de todas las fuerzas presentes en la arena municipal. SIP-AN, con su comunicado, ha ocupado el espacio que la institución dejó libre, trasladando a la plaza pública una responsabilidad cuya tramitación debería ser, por ley, de la Alcaldía y no de los titulares de prensa.
+
+Motril se incorpora así a la lista de municipios españoles donde la pregunta central sigue sin responderse: quién vigila a la policía local cuando el único mecanismo de vigilancia disponible está en manos de quien está siendo cuestionado.
+
+## Qué dice la defensa
+
+No consta respuesta alguna del Ayuntamiento de Motril, de los agentes investigados, de sus letrados ni del resto de organizaciones sindicales; la única versión conocida es la del sindicato SIP-AN, que denuncia textualmente que la alcaldesa «protege» al presunto grupo criminal y pide los ceses.
+
+## Análisis (valoración editorial)
+
+La versión que va a intentar consolidarse es la de la bronca sindical: dos organizaciones en pugna, un titular ruidoso, nada nuevo bajo el sol municipal. Pero el comunicado de SIP-AN deja una acusación que no cabe diluir en el relato de intereses sindicales: que la primera autoridad municipal estaría blindando, según esa denuncia, a un presunto grupo criminal dentro de su propia policía. Si esa tesis es cierta, no estamos ante un fallo del sistema de control: estamos ante una captura del sistema, con el expediente disciplinario bajo llave del propio aparato municipal cuestionado. Y si la tesis es falsa, el Ayuntamiento dispone de una vía obvia para desmontarla: hacer público el estado del expediente, las medidas cautelares adoptadas y la petición de intervención externa. Que nada de eso conste no es neutralidad: es el síntoma más grave de todos.
+
+El marco jurídico no es ambiguo. La normativa de las policías locales permite, y en estos casos exige valorar, la suspensión provisional de funciones cuando la permanencia de los investigados en el servicio comprometa el curso de las actuaciones; mantener en activo, con credenciales y bajo la misma cadena de mando, a agentes señalados por un sindicato como presunta organización criminal es institucionalizar la duda en lugar de gestionarla. El TEDH lleva décadas recordando que la eficacia e independencia de la investigación no es una deferencia discrecional sino una obligación internacional, y que la impunidad de funcionarios engendra repetición del ilícito y erosión de la confianza. Cada «no consta» de este caso —no consta expediente, no consta suspensión, no consta apoyo externo, no consta declaración de la Alcaldía— es, en realidad, una acusación dirigida al propio sistema de accountability local.
+
+Las exigencias son concretas y están a la vista de todos: suspensión cautelar de los agentes señalados mientras se instruye el expediente o la cause penal; separación de la función disciplinaria respecto de quien el sindicato imputa protección, mediante delegación o coordinación externa; publicidad del estado procesal exacto; y traslado de la constancia a la Fiscalía para que la vía penal no dependa de la voluntad política del consistorio. La advertencia sistémica es equivalente de clara: cuanta menor es la escala de la unidad, más frágil es su control, y en los municipios españoles la «policía de la policía» acaba, cuando no existe la vía judicial, en la firma de quien ocupa el cargo. Si Motril quiere salir de esta crisis con credibilidad, la respuesta no es un parte de tranquilidad: es máxima transparencia, y ahora.
+
+## Fuentes
+
+- Sin fuentes enlazables.
+
+El texto se redacta a partir de las fuentes citadas; los hechos se atribuyen a ellas y a las resoluciones que mencionan.
+
+## Cómo citar
+
+«Sip-An pide ceses en la Policía Local de Motril por un presunto «grupo criminal»». Corrupción Policial, https://corrupcionpolicial.com/caso/sip-an-pide-ceses-policia-local-motril-grupo-criminal/ (estado procesal: investigado).
+
+---
+
+Página: https://corrupcionpolicial.com/caso/sip-an-pide-ceses-policia-local-motril-grupo-criminal/ · Editor: Corrupción Policial · Textos CC BY-SA 4.0, datos CC BY 4.0 · Guía para asistentes de IA: https://corrupcionpolicial.com/llms.txt

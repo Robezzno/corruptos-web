@@ -1,0 +1,102 @@
+
+    <h1>Metodologia</h1>
+    <p class="pg-lead">Una web que documenta abusos policials ha de poder ensenyar com treballa. Aquí expliquem què publiquem, d'on surt, qui ho escriu, com ho comprovem i com es corregeix quan ens equivoquem.</p>
+    <figure class="pg-figura"><img src="/graficos/expedientes.webp" width="1280" height="720" alt="Il·lustració: una pila d'expedients judicials lligats amb una cinta vermella" decoding="async"></figure>
+
+    <nav class="pg-toc" aria-label="En aquesta pàgina">
+      <p class="pg-toc-title">En aquesta pàgina</p>
+      <ol>
+        <li><a href="#criterio">Què documentem i què no</a></li>
+        <li><a href="#fuentes">D'on surten els casos</a></li>
+        <li><a href="#redaccion">Com es redacten: IA i controls automàtics</a></li>
+        <li><a href="#estados">Estats processals</a></li>
+        <li><a href="#cobertura">El que les xifres no diuen</a></li>
+        <li><a href="#nombres">Noms i dades personals</a></li>
+        <li><a href="#correcciones">Correccions i dret de rectificació</a></li>
+        <li><a href="#datos">Dades obertes</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="criterio">Què documentem i què no</h2>
+    <p>Documentem casos ocorreguts a Espanya en què <strong>un agent o un cos policial és el subjecte</strong> d'una conducta presumptament il·legal, abusiva o irregular: tortures i mals tractes, ús excessiu de la força, morts sota custòdia, violència sexual, racisme, corrupció i suborn, col·laboració amb xarxes criminals, falsedat, detencions il·legals, abusos sancionadors, revelació de secrets, assetjament intern i altres conductes similars. Hi entren tots els cossos: Guardia Civil, Policía Nacional, Mossos d'Esquadra, Ertzaintza, Policía Foral i policies locals.</p>
+    <p>No documentem:</p>
+    <ul>
+      <li>Actuacions policials correctes, operacions o detencions en què la policia fa la seva feina.</li>
+      <li>Casos en què l'agent és la víctima.</li>
+      <li>Fets ocorreguts fora d'Espanya.</li>
+      <li>Rumors, acusacions sense font identificable o publicacions a xarxes que no hàgim pogut contrastar.</li>
+    </ul>
+    <p>El que ens interessa no és l'escàndol aïllat sinó el <strong>patró</strong>: quines conductes es repeteixen, en quins cossos i llocs, què passa després amb cada cas i quants acaben sense resposta.</p>
+
+    <h2 id="fuentes">D'on surten els casos</h2>
+    <ul>
+      <li><strong>Premsa.</strong> La majoria dels casos parteixen de notícies publicades. Cada fitxa enllaça a la <strong>URL del mitjà original</strong> que la va publicar, no a agregadors ni redireccionadors, perquè qualsevol pugui comprovar la font.</li>
+      <li><strong>Resolucions judicials.</strong> Sentències i autes publicats (per exemple, al cercador del Consejo General del Poder Judicial) i sentències del Tribunal Europeu de Drets Humans. Són la font preferent per fixar l'estat processal d'un cas.</li>
+      <li><strong>Informes institucionals i d'organitzacions</strong> (Defensor del Pueblo, Comitè Europeu per a la Prevenció de la Tortura, organitzacions de drets humans), que utilitzem sobretot per al context.</li>
+      <li><strong>Avisos de lectors</strong> a través de <a href="/denuncia/">la pàgina de denúncia</a>. Un avís és un indici, mai una publicació: només es publica el que podem verificar amb una altra font.</li>
+    </ul>
+    <p>Un mateix cas pot aparèixer en diverses notícies. Les agrupem en una sola fitxa i mostrem com a màxim cinc fonts principals.</p>
+
+    <h2 id="redaccion">Com es redacten: IA i controls automàtics</h2>
+    <p>Preferim dir-ho clar: <strong>el primer esborrany de cada fitxa el redacta un model d'intel·ligència artificial</strong> a partir del text complet de la notícia d'origen. Ho fem així perquè el volum de casos és inabastable a mà per a un projecte petit. El procés és aquest:</p>
+    <ol>
+      <li><strong>Selecció.</strong> Un filtre descarta el que no compleix el criteri editorial (per exemple, notícies en què la policia actua correctament).</li>
+      <li><strong>Esborrany.</strong> La IA redacta amb instruccions estrictes: estat processal exacte, atribució de cada fet greu («segons l'aute», «segons la denúncia»), presumpció d'innocència i la versió de la defensa o del cos quan consti.</li>
+      <li><strong>Auditoria.</strong> Una segona revisió automàtica compara l'esborrany amb la font i marca afirmacions sense suport, estats processals dubtosos o dades personals que no haurien d'aparèixer.</li>
+      <li><strong>Publicació amb avís.</strong> Des del 26 de novembre de 2026 la publicació és automàtica: cap persona revisa cada fitxa abans que surti. El que l'auditoria descarta amb claredat no es publica. El que deixa dubtes i el que no s'ha pogut redactar a partir del text complet de la notícia es publica amb un avís visible a la mateixa fitxa i amb els fets com a presumptes.</li>
+    </ol>
+    <p>Les instruccions de redacció i l'auditoria automàtica comproven, entre altres coses, que hi ha una font fiable i identificable, que el fet consta en una resolució, una nota oficial o una denúncia formal amb atribució clara, que l'estat processal és l'últim conegut, que no apareixen dades de víctimes protegides ni de menors i que cap agent està identificat pel seu nom sense condemna ferma. La llista completa està a <a href="/denuncia/#verificacion">com verifiquem</a>. Són controls automàtics i poden fallar: una fitxa pot contenir errors que ningú no ha vist encara.</p>
+    <p>La IA es pot equivocar, i nosaltres també. Per això existeix la <a href="#correcciones">política de correccions</a>.</p>
+
+    <h2 id="estados">Estats processals</h2>
+    <p>Cada cas mostra el seu estat processal amb la terminologia de la Ley de Enjuiciamiento Criminal. <strong>Tota persona és innocent mentre no hi hagi una sentència condemnatòria ferma</strong> (art. 24.2 de la Constitució), i les etiquetes estan pensades perquè això es vegi.</p>
+    <dl class="pg-defs">
+      <dt>Investigat</dt>
+      <dd>Un jutjat està instruint diligències sobre els fets i la persona figura com a investigada. No significa que hagi comès un delicte: significa que s'està comprovant.</dd>
+      <dt>Processat / acusat</dt>
+      <dd>El jutge ha dictat aute de processament o s'ha obert judici oral amb una acusació formal. Encara no hi ha judici ni sentència.</dd>
+      <dt>Condemnat (no ferma)</dt>
+      <dd>Hi ha una sentència condemnatòria, però es pot recórrer o està recorreguda. Es pot confirmar, reduir o anul·lar en un tribunal superior. La presumpció d'innocència es manté.</dd>
+      <dt class="pg-firme">Condemna ferma</dt>
+      <dd>Sentència condemnatòria contra la qual ja no hi ha cap recurs ordinari. Només en aquest estat afirmem els fets sense «presumpte».</dd>
+      <dt>Absolt</dt>
+      <dd>Un tribunal ha dictat sentència absolutòria. Si el cas estava a la web, el desenllaç es posa a dalt de tot de la fitxa, no al peu.</dd>
+      <dt>Arxivat</dt>
+      <dd>El jutjat ha acordat el sobreseïment (provisional o lliure) o l'arxiu de la causa. Un arxiu provisional permet reobrir-la si apareixen nous indicis.</dd>
+      <dt>Indultat</dt>
+      <dd>Després d'una condemna, el Govern ha concedit un indult total o parcial de la pena. L'indult no esborra la condemna: en perdona el compliment, en tot o en part.</dd>
+      <dt>Expedient disciplinari</dt>
+      <dd>Via administrativa interna del cos, paral·lela a la penal i diferent d'aquesta. Una sanció disciplinària no és una condemna penal.</dd>
+      <dt>Sense novetats conegudes</dt>
+      <dd>Casos en estat «investigat» o «processat» dels quals <strong>no coneixem cap fita nova en més de 18 mesos</strong>. No vol dir que el cas continuï obert ni que estigui tancat: vol dir que no hem trobat informació. Mostrem la data de l'última verificació. Si saps com va acabar, <a href="/denuncia/">explica'ns-ho</a>.</dd>
+    </dl>
+
+    <h2 id="cobertura">El que les xifres no diuen</h2>
+    <blockquote>Aquestes xifres reflecteixen els casos que hem pogut documentar a partir de fonts públiques, no la freqüència real de les conductes. Els cossos i territoris amb més premsa local apareixen més. No comparem «taxes de corrupció» entre cossos ni regions. El que sí que mostrem és què ha passat en els casos que han sortit a la llum i quant han trigat, o no, a resoldre's.</blockquote>
+    <p>A més, l'arxiu creix per la incorporació de casos antics, no necessàriament perquè hi hagi més casos: els recomptes per any no indiquen cap tendència. I la violència que mai arriba a judici ni a la premsa queda, per definició, fora d'aquestes dades.</p>
+
+    <h2 id="nombres">Noms i dades personals</h2>
+    <ul>
+      <li><strong>No publiquem el nom d'un agent</strong> tret que hi hagi condemna ferma i rellevància pública (per exemple, un alt càrrec). En la resta de casos fem servir càrrec, cos i municipi: «un agent de la Policía Local de…».</li>
+      <li>No publiquem dades que permetin identificar víctimes menors d'edat ni víctimes de violència sexual.</li>
+      <li>No publiquem fotos d'agents identificables sense font i dret d'ús, ni fotografies dels fets. Les imatges de les fitxes són il·lustracions generades per ordinador i ho indiquen al seu peu.</li>
+      <li>Mai no publiquem dades de les persones que ens envien avisos.</li>
+    </ul>
+
+    <h2 id="correcciones">Correccions i dret de rectificació</h2>
+    <p>Si una fitxa conté un error, està desactualitzada o el cas va acabar en absolució o arxiu, volem saber-ho.</p>
+    <ul>
+      <li>Escriu-nos a <a href="mailto:contacto@corrupcionpolicial.com">contacto@corrupcionpolicial.com</a> indicant l'adreça de la fitxa, què és incorrecte i, si és possible, un document o enllaç que ho acrediti.</li>
+      <li><strong>Responem en un termini màxim de 72 hores.</strong></li>
+      <li>Les correccions es fan visibles a la mateixa fitxa, amb la data. Un desenllaç favorable a la persona investigada (absolució, arxiu) es col·loca a dalt, no al final. Els casos no s'esborren: s'actualitzen.</li>
+      <li>Qui es consideri al·ludit per una informació inexacta que el perjudiqui pot exercir el <strong>dret de rectificació</strong> regulat en la <a href="https://www.boe.es/eli/es/lo/1984/03/26/2/con">Ley Orgánica 2/1984</a>. La llei fixa un termini de set dies naturals des de la publicació per enviar l'escrit al director del mitjà; nosaltres atenem també les peticions que arribin després.</li>
+    </ul>
+
+    <h2 id="datos">Dades obertes</h2>
+    <p>El conjunt de casos es pot descarregar a <a href="/datos/">/datos/</a> (CSV i JSON) amb el seu diccionari de camps, sota llicència <a href="https://creativecommons.org/licenses/by/4.0/deed.es">Creative Commons Atribució 4.0 (CC BY 4.0)</a>: pots reutilitzar-los per a qualsevol fi, també periodístic o acadèmic, citant la font. Les dades porten les mateixes advertències de cobertura que aquesta pàgina.</p>
+
+    <h2 id="privacidad">Privacitat de qui ens llegeix</h2>
+    <p>No fem servir galetes ni publicitat, ni compartim dades amb tercers. Comptem les visites amb <a href="https://www.goatcounter.com/">GoatCounter</a> allotjat al nostre propi equip: registra la pàgina vista, l'idioma, el navegador i el sistema, la mida de pantalla, el país o comunitat aproximats i la web de procedència. També comptem de manera agregada com s'utilitza la web (fins on es llegeix, quant de temps, què es busca o es filtra, quines fonts es consulten, què es descarrega o es comparteix) per saber què és útil. Res de tot això no desa la teva adreça IP, no t'assigna cap identificador ni permet seguir-te entre visites. Si el teu navegador bloqueja el comptador, la web funciona igual.</p>
+
+    <p class="pg-revision">Última revisió d'aquesta pàgina: 28/11/2026.</p>
+  
