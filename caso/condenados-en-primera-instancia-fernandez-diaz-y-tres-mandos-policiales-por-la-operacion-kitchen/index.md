@@ -1,0 +1,72 @@
+# Condenados en primera instancia Fernández Díaz y tres mandos policiales por la Operación Kitchen
+
+> Estado procesal: **Condenado (no firme)**. Hay sentencia condenatoria, pero puede recurrirse o está recurrida. No es definitiva. Salvo condena firme, rige la presunción de inocencia y los hechos son presuntos.
+
+- Ficha: https://corrupcionpolicial.com/caso/condenados-en-primera-instancia-fernandez-diaz-y-tres-mandos-policiales-por-la-operacion-kitchen/
+- Fecha de los hechos: 2013
+- Fecha de la noticia: 2026-12-15
+- Publicado aquí: 2026-12-15
+- Cuerpo: Policía Nacional
+- Conducta: Corrupción, cohecho y extorsión, Revelación de secretos y acceso a datos, Falsedad y obstrucción a la justicia
+- Lugar: Madrid
+- Órgano judicial: Audiencia Nacional
+
+## Resumen
+
+La Audiencia Nacional ha condenado en primera instancia a seis de los diez acusados por la 'Operación Kitchen', el operativo montado desde la cúpula de Interior bajo el Gobierno de Rajoy para hacerse con las pruebas que Luis Bárcenas guardaba contra el PP en el caso Gürtel. El tribunal impone 12 años y tres meses de prisión al exministro Jorge Fernández Díaz y a su exnúmero dos Francisco Martínez, y 11 años y 11 meses al exdirector adjunto operativo de la Policía Nacional Eugenio Pino, al comisario jubilado José Manuel Villarejo y al inspector Andrés Manuel Gómez Gordo. No consta que la sentencia sea firme.
+
+## Cronología procesal
+
+- 2026-12-15: Solo consta la noticia de esta fecha. No hemos comprobado novedades posteriores.
+
+## Relato
+
+La Audiencia Nacional ha hecho pública este martes una sentencia en la que declara probado que, bajo el Gobierno del PP y de Mariano Rajoy, se puso en marcha «desde la cúpula del Ministerio del Interior» una operación destinada a obtener la información y las pruebas materiales en poder del entonces tesorero del PP, Luis Bárcenas, que pudieran incriminar a la formación o a sus dirigentes en el caso Gürtel, y a evitar que ese material fuera finalmente aportado al proceso judicial. Según el fallo, la trama utilizó a Sergio Ríos, chófer del extesorero, para conseguir los llamados 'papeles de Bárcenas', publicados por El País en 2013. Ríos, tras varios contactos, aceptó el encargo y pasó a trabajar a las órdenes de la denominada 'cloaca' policial. La sentencia recoge que todos los policías y mandos que trataban con el chófer para obtener información «reportaban» de forma directa a Eugenio Pino, a Francisco Martínez y al propio ministro Jorge Fernández Díaz.
+
+El fallo condena a seis de los diez principales acusados y absuelve a los otros cuatro, según la información publicada por El Diario. Las penas principales recaen en el exministro del Interior Jorge Fernández Díaz y en el exsecretario de Estado Francisco Martínez, ambos con 12 años y tres meses de prisión, 17 años de inhabilitación para empleos o cargos públicos y una multa de 100 euros diarios durante 21 meses. Eugenio Pino, director adjunto operativo (DAO) de la Policía Nacional entre enero de 2012 y junio de 2016, el comisario jubilado José Manuel Villarejo —que estuvo en prisión provisional entre noviembre de 2017 y febrero de 2021— y el inspector Andrés Manuel Gómez Gordo han sido condenados a 11 años y 11 meses de cárcel cada uno. Los delitos apreciados son descubrimiento y revelación de secretos, encubrimiento y malversación de caudales públicos. El tribunal aplica a todos ellos el atenuante por dilaciones extraordinarias del procedimiento. La resolución se ha dictado en primera instancia y no consta en la información disponible que sea firme.
+
+La operación, tal como la describe la sentencia, tensiona varios derechos fundamentales. El artículo 18.1 de la Constitución garantiza el derecho al honor, a la intimidad personal y familiar y a la propia imagen, y el 18.3 el secreto de las comunicaciones; el tribunal condena precisamente por descubrimiento y revelación de secretos, lo que sitúa la conducta en el núcleo de ese precepto. El artículo 24.1 CE reconoce el derecho a la tutela judicial efectiva sin indefensión, y el objetivo declarado de la operación —que el material en poder de Bárcenas «no fuera finalmente aportado al proceso judicial»— apunta directamente a la obstrucción de un procedimiento en el que se dirimían responsabilidades penales. El artículo 9.3 CE prohíbe la arbitrariedad de los poderes públicos y garantiza la legalidad, y el 103.1 somete a la Administración a la ley y al Derecho. En el plano internacional, el artículo 8 del Convenio Europeo de Derechos Humanos exige que toda injerencia en la vida privada esté prevista en la ley, persiga un fin legítimo y sea necesaria y proporcionada en una sociedad democrática; el artículo 6 protege el proceso equitativo.
+
+El caso no es un episodio aislado, sino la expresión documentada de un patrón: el uso de estructuras policiales y de fondos reservados para fines políticos. La sentencia sitúa la operación en la cúpula del Ministerio del Interior, con el número dos operativo de la Policía Nacional y un comisario jubilado como piezas operativas, y con un inspector que fue director general de Documentación y Análisis de la Junta de Castilla-La Mancha entre octubre de 2011 y marzo de 2015, según el propio fallo. La instrucción de la macrocausa ha dado lugar a otras piezas sobre el empleo de medios policiales con fines ajenos a la seguridad pública, y el término 'cloaca' —acuñado en la investigación— remite a una red estable, no a una improvisación. España tiene precedentes conocidos de aparatos del Estado desviados hacia la guerra política, como los GAL o el uso partidista de información reservada. La novedad de Kitchen es que la condena alcanza a la cúpula política y policial que diseñó el operativo.
+
+El control interno no funcionó. La operación se diseñó y ejecutó desde la propia cadena de mando: el ministro, el secretario de Estado y el número dos operativo de la Policía Nacional. Cuando el órgano que debe vigilar forma parte de la estructura que delinque, la Inspección de Servicios y Asuntos Internos quedan estructuralmente inhabilitados. No consta en la información disponible que el Ministerio del Interior haya abierto expediente disciplinario a los agentes condenados ni que haya revisado los protocolos de uso de los fondos reservados tras conocerse el fallo. Tampoco consta que la institución haya explicado públicamente cómo pudo autorizarse el pago de conceptos detraídos de esos fondos: la sentencia declara probado que el ministro «consintió que se abonasen los conceptos detraídos de los fondos reservados sin hacer nada por evitarlo». La Ley 11/1995 regula la utilización y el control de los créditos destinados a gastos reservados y somete su fiscalización al Tribunal de Cuentas; la pregunta que el caso deja abierta es por qué ese control no detectó el desvío.
+
+No consta en la información disponible la versión de las defensas ni si los condenados han anunciado recurso. Lo que sí recoge el fallo es que el tribunal descartó las acusaciones más graves —organización criminal, grupo criminal, asociación ilícita, allanamiento de domicilio de persona jurídica, prevaricación, tráfico de influencias, cohecho, omisión del deber de impedir delitos, obstrucción a la justicia y coacciones— y concentró la condena en el encubrimiento, la revelación de secretos y la malversación. Esa delimitación merece lectura crítica: el tribunal declara probada la existencia de un operativo planificado desde la cúpula para sustraer pruebas a un proceso judicial, pero no aprecia los tipos propios de la criminalidad organizada. La distancia entre «operación» y «organización criminal» es, en buena medida, una cuestión de calificación jurídica; los hechos probados describen una estructura con jerarquía, financiación pública y objetivos ilícitos. Cabe preguntarse cómo se compadece esa descripción con la absolución por los delitos más graves.
+
+El estándar europeo es exigente con las injerencias secretas. El Tribunal Europeo de Derechos Humanos ha reiterado que la vigilancia y la obtención encubierta de información solo son conformes al artículo 8 del Convenio si existe una base legal accesible y precisa, un fin legítimo y controles independientes efectivos; la ausencia de esos controles convierte la medida en arbitraria. En el ámbito de la integridad institucional, el GRECO —el órgano anticorrupción del Consejo de Europa— ha evaluado a España con recomendaciones sobre prevención de la corrupción y rendición de cuentas en las instituciones públicas. Informes de organismos de control y de organizaciones civiles han señalado de forma recurrente la opacidad de los gastos reservados. La sentencia de Kitchen no inventa un problema: documenta, con nombres, cargos y cifras, lo que esas advertencias venían anticipando.
+
+No consta en la información disponible la reacción de los partidos políticos, de las acusaciones populares ni de los colectivos afectados. El caso, sin embargo, tiene una dimensión que trasciende lo judicial: la operación se dirigió contra un procedimiento —el caso Gürtel— en el que se investigaba la financiación del principal partido de Gobierno. Quien sustrae pruebas a un proceso no solo vulnera la intimidad de un ciudadano; priva a las demás partes —acusaciones, víctimas, Hacienda— de material probatorio y altera la posición de todos los intervinientes. La confianza pública en la Administración de Justicia depende de que los medios del Estado no se pongan al servicio de una de las partes. Y la confianza en la Policía Nacional depende de que la institución se desmarque con hechos de quienes usaron su uniforme, sus bases de datos y sus fondos para un fin partidista.
+
+La información disponible no detalla la identidad de los cuatro acusados absueltos ni el contenido íntegro del fallo. Sí consta que la sentencia absuelve a los condenados por los delitos de organización criminal, grupo criminal, asociación ilícita, allanamiento de domicilio de persona jurídica, prevaricación, tráfico de influencias, cohecho, omisión del deber de impedir delitos, obstrucción a la justicia y coacciones. La Fiscalía había pedido para Fernández Díaz y Martínez 15 años de prisión y 33 de inhabilitación, y para Villarejo 19 años y 42 de inhabilitación, además de multas diarias; las penas finalmente impuestas quedan por debajo de esas peticiones. El atenuante por dilaciones extraordinarias —es decir, por la lentitud del propio procedimiento— rebaja la condena de todos ellos. Que la tardanza de la Justicia acabe beneficiando a quienes obstruyeron un proceso judicial es una paradoja que el caso deja sobre la mesa.
+
+En un país donde la cúpula del Ministerio del Interior ha podido usar fondos reservados y estructuras policiales para proteger a un partido, la condena de Kitchen es una excepción que confirma el déficit estructural de rendición de cuentas del aparato policial español.
+
+## Qué dice la defensa
+
+No consta su posición en las fuentes consultadas.
+
+## Análisis (valoración editorial)
+
+La sentencia desmonta la coartada de la «actuación aislada». No hubo un grupo de policías descontrolados: hubo un ministro, un secretario de Estado y el número dos operativo de la Policía Nacional, con fondos reservados y una red estable que reportaba directamente a la cúpula. Cuando el diseño del delito coincide con la cadena de mando, el control interno no es un mecanismo de defensa democrática: es una ficción. Asuntos Internos e Inspección de Servicios no podían investigar a quienes les nombraban y les daban órdenes. El Ministerio del Interior no es aquí una víctima de sus subordinados; es, según el fallo, la institución que financió el operativo y cuyo máximo responsable consintió los pagos «sin hacer nada por evitarlo».
+
+El fallo deja además un regusto amargo. El tribunal declara probado un operativo planificado desde la cúpula para que pruebas incriminatorias no llegaran a un proceso judicial, pero absuelve por organización criminal, cohecho, tráfico de influencias y obstrucción a la justicia, y aplica a todos los condenados un atenuante por las dilaciones del procedimiento. El mensaje que sale de la sala es inquietante: obstruir la Justicia desde lo más alto del Estado puede costar doce años, pero con descuentos, y la lentitud del propio sistema acaba premiando a quien lo bloqueó. Mientras no se reforme de verdad la fiscalización de los gastos reservados —con acceso efectivo del Tribunal de Cuentas y control parlamentario real— y no exista una autoridad externa e independiente con poder de investigación sobre los cuerpos policiales, la próxima 'cloaca' tendrá el mismo margen.
+
+No consta que nadie haya asumido responsabilidad política ni que la institución haya abierto expedientes disciplinarios o explicado cómo se autorizaron los pagos. La condena individual es necesaria, pero insuficiente: sin depuración interna, sin transparencia sobre los fondos reservados y sin control externo, el Estado seguirá siendo el único vigilante de sí mismo en los asuntos donde más se juega la democracia.
+
+## Fuentes
+
+- [eldiario.es](https://www.eldiario.es/politica/sentencia-judicial-operacion-kitchen_1_13738676.html)
+- [elpais.com](https://elpais.com/espana/2026-12-15/las-anotaciones-de-las-agendas-de-villarejo-claves-para-condenar-en-kitchen-llamada-sistematica-del-ministro-sobre-barcenas.html)
+- [elpais.com](https://elpais.com/espana/2026-12-15/los-papeles-de-barcenas-la-exclusiva-de-el-pais-que-desato-la-trama-del-caso-kitchen-segun-la-sentencia.html)
+- [elplural.com](https://www.elplural.com/autonomias/castilla-la-mancha/casi-12-anos-carcel-policia-cospedal-gobierno-castilla-la-mancha-trama-kitchen_807281102)
+- [elplural.com](https://www.elplural.com/sociedad/tribunales/13-anos-despues-inicio-cloacas-16-dias-despues-elecciones-sentencia-kitchen-tiempos-justicia-pp_807294102)
+
+El texto se redacta a partir de las fuentes citadas; los hechos se atribuyen a ellas y a las resoluciones que mencionan.
+
+## Cómo citar
+
+«Condenados en primera instancia Fernández Díaz y tres mandos policiales por la Operación Kitchen». Corrupción Policial, https://corrupcionpolicial.com/caso/condenados-en-primera-instancia-fernandez-diaz-y-tres-mandos-policiales-por-la-operacion-kitchen/ (estado procesal: condenado (no firme)).
+
+---
+
+Página: https://corrupcionpolicial.com/caso/condenados-en-primera-instancia-fernandez-diaz-y-tres-mandos-policiales-por-la-operacion-kitchen/ · Editor: Corrupción Policial · Textos CC BY-SA 4.0, datos CC BY 4.0 · Guía para asistentes de IA: https://corrupcionpolicial.com/llms.txt

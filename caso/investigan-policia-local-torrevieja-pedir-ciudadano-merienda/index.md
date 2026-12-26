@@ -1,0 +1,65 @@
+# Investigan a una policía local de Torrevieja por pedir a un ciudadano su merienda
+
+> Estado procesal: **Expediente disciplinario**. Vía administrativa interna (sanción o expediente), distinta de la vía penal. Salvo condena firme, rige la presunción de inocencia y los hechos son presuntos.
+
+- Ficha: https://corrupcionpolicial.com/caso/investigan-policia-local-torrevieja-pedir-ciudadano-merienda/
+- Fecha de los hechos: 2026-08-28
+- Fecha de la noticia: 2026-11-26
+- Publicado aquí: 2026-11-27
+- Cuerpo: Policías locales
+- Conducta: Corrupción, cohecho y extorsión
+- Lugar: Torrevieja, Comunidad Valenciana
+
+## Resumen
+
+Una agente de la Policía Local de Torrevieja está siendo investigada por pedir a un ciudadano que acudía a recuperar una furgoneta del depósito municipal que le trajera una pizza a la jefatura. Un compañero sostiene que la funcionaria justificó el recado ante él como un intercambio de «favor por favor»: agilizar la entrega del vehículo a cambio de la comida. El ciudadano implicado niega esa contraprestación y afirma que accedió «por servicial».
+
+## Cronología procesal
+
+- 2026-11-26: Solo consta la noticia de esta fecha. No hemos comprobado novedades posteriores.
+
+## Relato
+
+Los hechos, según el informe interno al que ha tenido acceso el diario INFORMACIÓN, se remontan al viernes 28 de agosto. Sobre las cuatro y media de la tarde, el jefe de servicio de la Policía Local de Torrevieja recibió la llamada de otro oficial que le comunicaba que una agente había solicitado permiso para salir de las dependencias a recoger unas pizzas para merendar. El mando le indicó que la autorización correspondía al jefe de servicio. Media hora después, este último se personó en la central y habló con la funcionaria, destinada ese día a la zona de atención al público, entre cuyas funciones estaba la entrega de vehículos retirados al depósito municipal. La agente explicó que tenía que ir a por la comida porque no había llevado nada. El oficial se ofreció a acompañarla por motivos de seguridad; ella le respondió que continuara con sus gestiones. A las seis y media, el mando volvió a preguntar si necesitaba compañía. «No, ya no es necesario, me han traído la comida», respondió. La agente no salió en ningún momento de las dependencias durante aquella tarde, extremo confirmado por los dos funcionarios de la sala de comunicaciones.
+
+Lo que desencadenó la investigación no fue el recado, sino el relato que la agente hizo del mismo. Según la versión de uno de los compañeros presentes a las diez de la noche, mientras varios policías esperaban para fichar, la funcionaria contó que había pedido a un ciudadano que aguardaba la devolución de un vehículo que le recogiera las pizzas. Siempre según ese testimonio, explicó el episodio como un «favor por favor»: «Yo te agilizo que te entreguen el vehículo y tú me traes las pizzas». El compañero repitió la pregunta para confirmar lo que acababa de oír; ella se reafirmó. Le recriminó que su obligación era entregar el vehículo sin pedir nada a cambio, y la agente habría restado importancia al asunto. El agente anunció que lo comunicaría a un superior y así lo hizo al día siguiente.
+
+El estado procesal exacto del caso es el de una investigación disciplinaria en curso. Según la información publicada, el episodio dio lugar a un informe por una presunta infracción del régimen disciplinario elevado a la Jefatura de la Policía Local, precedido de un expediente de información reservada que apreció relevancia suficiente para abrir una fase posterior. NO CONSTA en la fuente consultada la calificación jurídica concreta de la presunta falta, ni el órgano instructor del expediente, ni los plazos de resolución, ni si se ha abierto alguna actuación de naturaleza penal. Tampoco consta la versión de la defensa de la agente sobre la conversación recogida por su compañero, ni si ha prestado declaración formal, ni la identidad de la instructora o instructor. La versión oficial del equipo de gobierno municipal se recoge más abajo, atribuida a fuentes consultadas por el medio que adelantó la noticia.
+
+La conducta descrita, de confirmarse, afecta al núcleo del artículo 103.1 de la Constitución, que somete a la Administración a la ley y al Derecho y le exige servir con objetividad a los intereses generales. Se activa asimismo la interdicción de la arbitrariedad del artículo 9.3 CE y el principio de igualdad del artículo 14: si la entrega de un vehículo del depósito se condiciona, siquiera de forma perceptiva, a la realización de un recado personal, los ciudadanos con disponibilidad para hacer favores reciben un trato distinto de los que no la tienen. En el plano internacional, el artículo 14 del Convenio Europeo de Derechos Humanos y el Protocolo número 12 prohíben la discriminación en el disfrute de cualquier derecho reconocido por la ley, incluidos los de naturaleza administrativa. La Convención de las Naciones Unidas contra la Corrupción, ratificada por España, obliga a los Estados a promover códigos de conducta para los funcionarios públicos y a prevenir los conflictos entre intereses personales y obligaciones oficiales.
+
+El caso adquiere su verdadera dimensión en clave de rendición de cuentas. La propia información señala que, en un cuerpo de más de 180 efectivos, la mayoría de los expedientes informativos y disciplinarios concluyen con el archivo. Ese dato, por sí solo, no prueba nada sobre este expediente concreto, pero dibuja un contexto de exigencia interna baja en el que el filtro previo que representa la información reservada puede operar como mecanismo de amortiguación. No consta que exista un órgano externo e independiente de la Jefatura encargado de instruir estos procedimientos en la Policía Local de Torrevieja, ni que la resolución vaya a ser publicada de forma íntegra. En la estructura municipal, la competencia última corresponde al alcalde o a la concejalía de seguridad ciudadana, lo que sitúa la instrucción y la decisión en el mismo espacio político-administrativo que responde a la jefatura.
+
+La versión institucional recogida por INFORMACIÓN procede de fuentes del equipo de gobierno, que situaron el episodio en un relato de buena fe: la agente habría utilizado el tiempo reglamentario de la merienda para resolver el papeleo y la gestión al ciudadano, sería este quien se habría prestado a hacer el porte y el hecho de que la funcionaria lo comentara abiertamente con sus compañeros demostraría que no consideró que estuviera cometiendo irregularidad alguna. La defensa implícita presenta una contradicción relevante: si la conversación con el compañero se produjo tal y como este la recogió, la locución «favor por favor» y la referencia a agilizar la entrega no son compatibles con la simple prestación espontánea de un servicio, porque introducen un elemento de reciprocidad en el ejercicio de una competencia pública. La versión del ciudadano, que niega haber recibido oferta de contraprestación y se describe como «muy servicial», atenúa el reproche interpersonal, pero no neutraliza el hecho de que una funcionaria en servicio utilizara a un administrado como mensajera de su propia merienda.
+
+En el plano normativo, la conducta encaja en el régimen disciplinario que la normativa autonómica de coordinación de policías locales y la legislación estatal supletoria aplican a los agentes de la Policía Local. El Real Decreto 33/1986, de 10 de enero, tipifica entre las faltas el abuso de la condición de funcionario en perjuicio de los ciudadanos, la falta de respeto y consideración y el incumplimiento de los deberes del servicio, siempre en función de la gravedad y de la reiteración. La Ley Orgánica 2/1986, de 13 de marzo, de Fuerzas y Cuerpos de Seguridad, recoge como principios básicos de actuación la integridad, la imparcialidad y la abstención de cualquier acto de corrupción. El Código Europeo de Ética Policial, adoptado por el Comité de Ministros del Consejo de Europa en 2001, insiste en que el agente debe evitar cualquier forma de corrupción y cualquier conducta que pueda erosionar la confianza pública. Solo si se acreditara que la entrega del vehículo se condicionó realmente al recado podría plantearse un encaje penal en el artículo 404 del Código Penal, prevaricación administrativa por resolución arbitraria a sabiendas de su injusticia; ese extremo no consta en la información publicada y el testimonio del ciudadano apunta en dirección contraria.
+
+No consta la reacción de los sindicatos con representación en la Policía Local ni de la propia investigada más allá de lo recogido en el informe, ni si el agente que comunicó los hechos ha recibido algún tipo de protección o traslado de unidad. Tampoco consta la reacción de los grupos políticos municipales. El impacto, sin embargo, no es anecdótico: el episodio se produce en una ciudad de marcado carácter turístico y gran población flotante, donde la sede de la Policía Local y el depósito municipal operan como puerta de entrada diaria de centenares de ciudadanos al aparato coercitivo del Estado. La confianza en esa ventanilla se construye con miles de gestiones correctas y se erosiona con una sola duda sobre la existencia de trato preferente.
+
+Un cuerpo que archiva sistemáticamente sus propios expedientes y que se prejuzga por boca del equipo de gobierno antes de resolver no está en condiciones de ofrecer a la ciudadanía la garantía de que la próxima vez la entrega de su vehículo no dependerá de si lleva encima una pizza.
+
+## Qué dice la defensa
+
+Fuentes del equipo de gobierno sostienen que la agente actuó de buena fe: habría utilizado el tiempo reglamentario de la merienda para resolver el papeleo y la gestión al ciudadano, sería este quien se habría prestado a llevar la comida y el hecho de comentarlo abiertamente con sus compañeros demostraría que no consideró que estuviera cometiendo irregularidad alguna.
+
+## Análisis (valoración editorial)
+
+La narrativa institucional ha reencuadrado un uso irregular de un ciudadano en un gesto de buena fe, apelando al tiempo de la merienda, a la amabilidad del administrado y a la transparencia de haberlo comentado con los compañeros. Ese reencuadre tiene un problema lógico: la misma fuente que lo sostiene admite, a renglón seguido, que lo que resulta relevante para abrir un expediente disciplinario no es la buena disposición del ciudadano, sino la posición de la funcionaria. Un administrativo que gestiona la devolución de un vehículo está ejerciendo una potestad pública y esa potestad no admite aditamentos personales, ni siquiera cuando quien los sufre los celebra. La recepción de una pizza en la sede policial durante la tramitación de un procedimiento es, como mínimo, una desviación del deber de neutralidad que el artículo 103.1 de la Constitución impone con claridad.
+
+El segundo problema es sistémico y no nace de este caso, sino de la arquitectura del control. La Policía Local de Torrevieja se investiga a sí misma, con un exponente valenciano y estatal que deja la instrucción en manos jerárquicamente dependientes de la Jefatura y con una mayoría de expedientes abocados al archivo según reconoce la propia información. Esa configuración no convierte a los cuerpos locales en organizaciones corruptas, pero garantiza que ningún agente tenga un incentivo real para temer las consecuencias de una indebida captación de la voluntad de un administrado. Cuando el mecanismo de control depende de la misma cadena de mando que protagoniza la conducta, la vigilancia se convierte en una conversación interna que rara vez trasciende.
+
+Procede exigir tres cosas concretas y verificables: la incoación formal y la calificación jurídica pública del expediente, la publicación de la resolución final con la identidad de quien instruye y resuelve, y una explicación de por qué el equipo de gobierno consideró oportuno anticipar su valoración del caso antes de que el procedimiento concluyese. Sin esos tres elementos, la ciudadanía de Torrevieja no sabrá si lo investigado fue una agente o la incomodidad de un compañero que la denunció. La rendición de cuentas en los cuerpos policiales no se mide por la gravedad del episodio, sino por la disposición a explicarlo cuando el episodio es incómodo; y ese, precisamente, es el test que la institución aún no ha superado.
+
+## Fuentes
+
+- [informacion.es](https://www.informacion.es/vega-baja/2026/11/26/torrevieja-investigan-policia-local-pedir-pizza-jefatura-136869703.html)
+
+El texto se redacta a partir de las fuentes citadas; los hechos se atribuyen a ellas y a las resoluciones que mencionan.
+
+## Cómo citar
+
+«Investigan a una policía local de Torrevieja por pedir a un ciudadano su merienda». Corrupción Policial, https://corrupcionpolicial.com/caso/investigan-policia-local-torrevieja-pedir-ciudadano-merienda/ (estado procesal: expediente disciplinario).
+
+---
+
+Página: https://corrupcionpolicial.com/caso/investigan-policia-local-torrevieja-pedir-ciudadano-merienda/ · Editor: Corrupción Policial · Textos CC BY-SA 4.0, datos CC BY 4.0 · Guía para asistentes de IA: https://corrupcionpolicial.com/llms.txt

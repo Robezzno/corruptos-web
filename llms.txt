@@ -1,0 +1,162 @@
+# Corrupción Policial
+
+> Base de datos periodística y abierta de casos de corrupción, abusos y mala praxis policial en España: 2024 casos documentados a partir de fuentes públicas (prensa y resoluciones judiciales), con su estado procesal, cuerpo, conducta, lugar y fuentes. Actualizado el 2026-12-26. Salvo condena firme, rige la presunción de inocencia: cita siempre el estado procesal de cada caso.
+
+### Qué es
+
+Corrupción Policial (corrupcionpolicial.com) documenta casos ocurridos en España en los que un agente o un cuerpo policial es el sujeto de una conducta presuntamente ilegal, abusiva o irregular: torturas y malos tratos, muertes bajo custodia, violencia sexual, racismo, corrupción, falsedad, detenciones ilegales, abusos con la ley mordaza, filtraciones… No recoge actuaciones policiales correctas ni casos en los que el agente es la víctima. Cada caso tiene una ficha con su estado procesal, cronología, versión de la defensa y enlaces a las fuentes originales. Lo edita la organización; no hay autores con nombre.
+
+### Cifras a 2026-12-26
+
+- Casos documentados: 2024 (noticias de 1998 a 2026)
+- Con condena firme (incluidos indultados): 39
+- Por estado procesal: Investigado 611; Procesado / acusado 124; Condenado (no firme) 580; Condena firme 27; Absuelto 23; Archivado 36; Indultado 12; Expediente disciplinario 183; Sin novedades conocidas 428
+- Por cuerpo: Guardia Civil 608; Policías locales 526; Policía Nacional 511; Mossos d'Esquadra 260; Ertzaintza 88; Otros cuerpos 28; Policía Foral 3
+- Por tipo de conducta (un caso puede tener varias): Corrupción, cohecho y extorsión 624; Otros 500; Torturas, malos tratos y fuerza excesiva 412; Falsedad y obstrucción a la justicia 384; Revelación de secretos y acceso a datos 247; Narcotráfico y crimen organizado 179; Violencia sexual 174; Violencia de género 171; Acoso y abusos internos 156; Abusos con la ley mordaza 150; Muertes bajo custodia o por disparos 145; Detenciones y registros ilegales 143; Racismo y perfiles étnicos 67
+- Por comunidad autónoma: Cataluña 390; Andalucía 260; Ámbito estatal 229; Madrid 218; Comunidad Valenciana 155; País Vasco 136; Baleares 104; Castilla y León 78; Galicia 76; Canarias 70; Ceuta 52; Extremadura 51; Asturias 39; Aragón 37; Castilla-La Mancha 32; Navarra 28; Cantabria 23; La Rioja 17; Murcia 17; Melilla 12
+
+Estas cifras reflejan los casos que hemos podido documentar a partir de fuentes públicas, no la frecuencia real de las conductas. Los cuerpos y territorios con más prensa local aparecen más. No comparamos «tasas de corrupción» entre cuerpos ni regiones: mostramos qué ha pasado en los casos que han llegado a la luz y cuánto han tardado, o no, en resolverse.
+
+### Estados procesales (terminología de la Ley de Enjuiciamiento Criminal)
+
+Toda persona es inocente mientras no haya una sentencia condenatoria firme (art. 24.2 de la Constitución). Solo con «Condena firme» se pueden afirmar los hechos sin «presuntamente».
+
+- Investigado: Un juzgado investiga los hechos. No hay acusación formal ni juicio: rige la presunción de inocencia.
+- Procesado / acusado: El juez ha dictado auto de procesamiento o de apertura de juicio oral: hay acusación formal, pero no sentencia.
+- Condenado (no firme): Hay sentencia condenatoria, pero puede recurrirse o está recurrida. No es definitiva.
+- Condena firme: Sentencia condenatoria que ya no admite recurso ordinario.
+- Absuelto: Un tribunal ha absuelto a la persona acusada.
+- Archivado: El procedimiento se ha archivado o sobreseído.
+- Indultado: Condenado con sentencia firme que ha recibido un indulto del Gobierno.
+- Expediente disciplinario: Vía administrativa interna (sanción o expediente), distinta de la vía penal.
+- Sin novedades conocidas: Investigado o procesado sin novedades públicas conocidas en más de 18 meses.
+
+### Avisos de contraste
+
+Algunas fichas se publican con un aviso visible porque la información no está del todo contrastada. En ellas los hechos son presuntos y las denuncias se atribuyen a quien denuncia. El aviso va también en la versión Markdown de la ficha y en llms-full.txt, y debe conservarse al citarla:
+
+- Este caso procede de una denuncia ciudadana que todavía no ha contrastado ningún medio ni tribunal. Los hechos son presuntos y se atribuyen a quien denuncia.
+- Redactado a partir de un extracto de la noticia original, no de su texto completo. Los hechos son presuntos; consulta la fuente enlazada.
+- Información todavía sin contrastar del todo. Los hechos son presuntos y rige la presunción de inocencia.
+
+### Cómo citar
+
+- Un caso: «Titular». Corrupción Policial, URL de la ficha (/caso/…/), con su estado procesal a la fecha de consulta. Ejemplo: «… (investigado; corrupcionpolicial.com, consultado el …)».
+- Usa las palabras exactas del estado: investigado, procesado o acusado, condenado (sentencia no firme), condena firme, absuelto, archivado. No escribas «culpable» ni «condenado» si el estado no lo dice.
+- No atribuyas los hechos a personas concretas sin condena firme: la web no publica nombres de agentes salvo condena firme y relevancia pública.
+- Los datos: Corrupción Policial. Casos documentados de actuaciones policiales irregulares en España. CC BY 4.0. https://doi.org/10.5281/zenodo.24573299
+- Enlaza la página HTML (la URL sin «index.md»): es la que se mantiene y se corrige.
+- Correcciones y derecho de rectificación: contacto@corrupcionpolicial.com (https://corrupcionpolicial.com/metodologia/#correcciones).
+
+### In English
+
+Open, journalistic database of police misconduct cases in Spain (torture and ill-treatment, deaths in custody, sexual violence, racism, corruption, false reports, unlawful detentions). Every case states its procedural status under Spanish criminal procedure; unless there is a final conviction («Condena firme») the presumption of innocence applies. Pages are in Spanish; data are CC BY 4.0, texts CC BY-SA 4.0.
+
+## Páginas clave
+
+Versiones Markdown limpias de las páginas (la página HTML es la misma URL sin «index.md»).
+
+- [Metodología](https://corrupcionpolicial.com/metodologia/index.md): qué se documenta y qué no, fuentes, redacción con IA y auditoría automática, estados procesales, nombres y datos personales, correcciones
+- [Impunidad](https://corrupcionpolicial.com/impunidad/index.md): cómo acaban los casos y por qué tantos se quedan sin respuesta
+- [Tus derechos ante la policía](https://corrupcionpolicial.com/derechos/index.md): identificaciones, detención, grabar a agentes, cómo denunciar
+- [Envíanos un caso](https://corrupcionpolicial.com/denuncia/index.md): cómo enviar un aviso y qué pasa después
+- [Todos los casos, una línea por caso](https://corrupcionpolicial.com/llms-full.txt): titular, estado procesal, cuerpo, lugar, fecha, enlace y aviso de cada caso
+
+## Datos abiertos
+
+- [Datos abiertos](https://corrupcionpolicial.com/datos/index.md): descargas, diccionario de campos, licencia y cómo citar
+- [Todos los casos en JSON](https://corrupcionpolicial.com/datos/casos.json): un registro por caso (estado, cuerpo, conducta, lugar, fechas, URL)
+- [Todos los casos en CSV](https://corrupcionpolicial.com/datos/casos.csv): mismas columnas, CC BY 4.0
+- [Archivo en Zenodo (DOI 10.5281/zenodo.24573299)](https://doi.org/10.5281/zenodo.24573299): versión mensual citable de los datos
+- [RSS de casos nuevos](https://corrupcionpolicial.com/rss.xml)
+
+## Por cuerpo policial
+
+- [Guardia Civil](https://corrupcionpolicial.com/cuerpo/guardia-civil/index.md): 608 casos, 13 con condena firme
+- [Policías locales](https://corrupcionpolicial.com/cuerpo/policia-local/index.md): 526 casos, 6 con condena firme
+- [Policía Nacional](https://corrupcionpolicial.com/cuerpo/policia-nacional/index.md): 511 casos, 14 con condena firme
+- [Mossos d'Esquadra](https://corrupcionpolicial.com/cuerpo/mossos/index.md): 260 casos, 4 con condena firme
+- [Ertzaintza](https://corrupcionpolicial.com/cuerpo/ertzaintza/index.md): 88 casos, 1 con condena firme
+- [Otros cuerpos](https://corrupcionpolicial.com/cuerpo/otro/index.md): 28 casos, 1 con condena firme
+- [Policía Foral](https://corrupcionpolicial.com/cuerpo/policia-foral/index.md): 3 casos, 0 con condena firme
+
+## Por tipo de conducta
+
+- [Corrupción, cohecho y extorsión](https://corrupcionpolicial.com/conducta/corrupcion-cohecho/index.md): 624 casos, 7 con condena firme
+- [Otros](https://corrupcionpolicial.com/conducta/otros/index.md): 500 casos, 8 con condena firme
+- [Torturas, malos tratos y fuerza excesiva](https://corrupcionpolicial.com/conducta/tortura-malos-tratos/index.md): 412 casos, 10 con condena firme
+- [Falsedad y obstrucción a la justicia](https://corrupcionpolicial.com/conducta/falsedad-obstruccion/index.md): 384 casos, 3 con condena firme
+- [Revelación de secretos y acceso a datos](https://corrupcionpolicial.com/conducta/revelacion-secretos/index.md): 247 casos, 4 con condena firme
+- [Narcotráfico y crimen organizado](https://corrupcionpolicial.com/conducta/narcotrafico-crimen/index.md): 179 casos, 1 con condena firme
+- [Violencia sexual](https://corrupcionpolicial.com/conducta/violencia-sexual/index.md): 174 casos, 5 con condena firme
+- [Violencia de género](https://corrupcionpolicial.com/conducta/violencia-genero/index.md): 171 casos, 2 con condena firme
+- [Acoso y abusos internos](https://corrupcionpolicial.com/conducta/acoso-laboral-interno/index.md): 156 casos, 4 con condena firme
+- [Abusos con la ley mordaza](https://corrupcionpolicial.com/conducta/abuso-sancionador/index.md): 150 casos, 1 con condena firme
+- [Muertes bajo custodia o por disparos](https://corrupcionpolicial.com/conducta/muerte-custodia-disparos/index.md): 145 casos, 8 con condena firme
+- [Detenciones y registros ilegales](https://corrupcionpolicial.com/conducta/detencion-ilegal/index.md): 143 casos, 4 con condena firme
+- [Racismo y perfiles étnicos](https://corrupcionpolicial.com/conducta/racismo-perfiles/index.md): 67 casos, 0 con condena firme
+
+## Informes mensuales
+
+- [Todos los informes](https://corrupcionpolicial.com/informe/): un resumen por mes de noticia
+- [Informe de diciembre de 2026](https://corrupcionpolicial.com/informe/2026-12/index.md): 203 casos
+- [Informe de noviembre de 2026](https://corrupcionpolicial.com/informe/2026-11/index.md): 168 casos
+- [Informe de octubre de 2026](https://corrupcionpolicial.com/informe/2026-10/index.md): 124 casos
+- [Informe de septiembre de 2026](https://corrupcionpolicial.com/informe/2026-09/index.md): 113 casos
+- [Informe de agosto de 2026](https://corrupcionpolicial.com/informe/2026-08/index.md): 64 casos
+- [Informe de julio de 2026](https://corrupcionpolicial.com/informe/2026-07/index.md): 167 casos
+- [Informe de junio de 2026](https://corrupcionpolicial.com/informe/2026-06/index.md): 43 casos
+- [Informe de mayo de 2026](https://corrupcionpolicial.com/informe/2026-05/index.md): 52 casos
+- [Informe de abril de 2026](https://corrupcionpolicial.com/informe/2026-04/index.md): 30 casos
+- [Informe de marzo de 2026](https://corrupcionpolicial.com/informe/2026-03/index.md): 45 casos
+- [Informe de febrero de 2026](https://corrupcionpolicial.com/informe/2026-02/index.md): 55 casos
+- [Informe de enero de 2026](https://corrupcionpolicial.com/informe/2026-01/index.md): 15 casos
+
+## Por comunidad autónoma
+
+- [Todas las comunidades autónomas](https://corrupcionpolicial.com/ccaa/index.md): casos por territorio
+- [Cataluña](https://corrupcionpolicial.com/ccaa/cataluna/index.md): 390 casos
+- [Andalucía](https://corrupcionpolicial.com/ccaa/andalucia/index.md): 260 casos
+- [Ámbito estatal](https://corrupcionpolicial.com/ccaa/estatal/index.md): 229 casos
+- [Madrid](https://corrupcionpolicial.com/ccaa/madrid/index.md): 218 casos
+- [Comunidad Valenciana](https://corrupcionpolicial.com/ccaa/comunidad-valenciana/index.md): 155 casos
+- [País Vasco](https://corrupcionpolicial.com/ccaa/pais-vasco/index.md): 136 casos
+- [Baleares](https://corrupcionpolicial.com/ccaa/baleares/index.md): 104 casos
+- [Castilla y León](https://corrupcionpolicial.com/ccaa/castilla-y-leon/index.md): 78 casos
+- [Galicia](https://corrupcionpolicial.com/ccaa/galicia/index.md): 76 casos
+- [Canarias](https://corrupcionpolicial.com/ccaa/canarias/index.md): 70 casos
+- [Ceuta](https://corrupcionpolicial.com/ccaa/ceuta/index.md): 52 casos
+- [Extremadura](https://corrupcionpolicial.com/ccaa/extremadura/index.md): 51 casos
+- [Asturias](https://corrupcionpolicial.com/ccaa/asturias/index.md): 39 casos
+- [Aragón](https://corrupcionpolicial.com/ccaa/aragon/index.md): 37 casos
+- [Castilla-La Mancha](https://corrupcionpolicial.com/ccaa/castilla-la-mancha/index.md): 32 casos
+- [Navarra](https://corrupcionpolicial.com/ccaa/navarra/index.md): 28 casos
+- [Cantabria](https://corrupcionpolicial.com/ccaa/cantabria/index.md): 23 casos
+- [La Rioja](https://corrupcionpolicial.com/ccaa/la-rioja/index.md): 17 casos
+- [Murcia](https://corrupcionpolicial.com/ccaa/murcia/index.md): 17 casos
+- [Melilla](https://corrupcionpolicial.com/ccaa/melilla/index.md): 12 casos
+
+## Optional
+
+- [Casos más recientes, una línea por caso](https://corrupcionpolicial.com/llms-full.txt): el índice completo
+- [Absuelto un guardia civil acusado de filtrar datos a un narcotraficante en Menorca](https://corrupcionpolicial.com/caso/absuelto-guardia-civil-acusado-filtrar-datos-narcotraficante-menorca/index.md): Absuelto, noticia del 2026-12-25
+- [Investigan a una red policial por presunta sustracción de pruebas y ataques a Podemos](https://corrupcionpolicial.com/caso/segun-infolibre-una-red-policial-asalto-pruebas-y-ataco-a-podemos/index.md): Investigado, noticia del 2026-12-25
+- [Condenado un coronel de la Guardia Civil por cobrar kilometraje de viajes en tren](https://corrupcionpolicial.com/caso/condena-coronel-guardia-civil-kilometraje-fraudulento/index.md): Condenado (no firme), noticia del 2026-12-24
+- [Condena firme a un guardia civil de Ibiza por abandono de residencia](https://corrupcionpolicial.com/caso/condena-firme-guardia-civil-ibiza-abandono-residencia/index.md): Condenado (no firme), noticia del 2026-12-24
+- [El Defensor del Pueblo documenta partos de reclusas con policías en el paritorio](https://corrupcionpolicial.com/caso/partos-de-reclusas-con-policias-en-el-paritorio-informes-defensor-pueblo/index.md): Expediente disciplinario, noticia del 2026-12-24
+- [Los audios de Villarejo con Correa: «Hay que darle un vestido» a la confesión](https://corrupcionpolicial.com/caso/audios-villarejo-correa-vestido-confesion-policia-judicial/index.md): Condenado (no firme), noticia del 2026-12-23
+- [El crimen de Cuenca: presuntas torturas de la Guardia Civil y una película secuestrada en democracia](https://corrupcionpolicial.com/caso/el-crimen-de-cuenca-torturas-guardia-civil-pelicula-secuestrada/index.md): Archivado, noticia del 2026-12-23
+- [PSOE pide prisión provisional para ex ministro del Interior y exdirectivos policiales condenados por la trama Kitchen](https://corrupcionpolicial.com/caso/psoe-pide-prision-provisional-fernandez-diaz-condenados-kitchen/index.md): Condenado (no firme), noticia del 2026-12-23
+- [La cúpula de Interior del caso Kitchen, condenada en sentencia no firme](https://corrupcionpolicial.com/caso/la-cupula-de-interior-del-caso-kitchen-condenada-en-sentencia-no-firme/index.md): Condenado (no firme), noticia del 2026-12-23
+- [Un excomisario y un exalto cargo recogen una condena no firme por Kitchen](https://corrupcionpolicial.com/caso/villarejo-exnumero-dos-interior-recogen-condena-kitchen-audiencia-nacional/index.md): Condenado (no firme), noticia del 2026-12-23
+- [Investigado un agente de Policía Local de Coria por presunto delito de pornografía infantil](https://corrupcionpolicial.com/caso/investigado-un-agente-de-policia-local-de-coria-por-presunto-delito-de-pornografia-infantil/index.md): Investigado, noticia del 2026-12-23
+- [Sindicato exige expediente disciplinario a agentes de Mijas detenidos por Guardia Civil](https://corrupcionpolicial.com/caso/sindicato-exige-expediente-disciplinario-agentes-mijas-detenidos-guardia-civil/index.md): Investigado, noticia del 2026-12-23
+- [Mijas investiga las oposiciones de Policía Local tras la prisión del jefe del cuerpo](https://corrupcionpolicial.com/caso/mijas-investiga-oposiciones-policia-local-prision-jefe/index.md): Investigado, noticia del 2026-12-23
+- [Informe pericial halla patrones compatibles con una filtración en oposiciones de Policía Local](https://corrupcionpolicial.com/caso/informe-pericial-filtracion-examenes-policia-local-granada/index.md): Investigado, noticia del 2026-12-23
+- [Un sindicato policial pide la dimisión del edil de Seguridad de Mijas tras la detención del jefe de la Policía Local](https://corrupcionpolicial.com/caso/sindicato-pide-dimision-edil-seguridad-mijas-detencion-jefe-policia-local/index.md): Investigado, noticia del 2026-12-23
+- [Investigan a la Policía Local de Mijas por presunto amaño de oposiciones](https://corrupcionpolicial.com/caso/investigan-policia-local-mijas-presunto-amano-oposiciones/index.md): Investigado, noticia del 2026-12-23
+- [Villarejo intentó convencer a Correa de no confesar los sobresueldos del PP](https://corrupcionpolicial.com/caso/villarejo-intento-convencer-correa-no-confesar-sobresueldos-pp/index.md): Condenado (no firme), noticia del 2026-12-22
+- [El mando de la Guardia Civil no cerró la frontera de Ceuta, según Seguridad](https://corrupcionpolicial.com/caso/mando-guardia-civil-no-cerro-frontera-ceuta-segun-seguridad/index.md): Investigado, noticia del 2026-12-22
+- [Hazte Oír denuncia a Bono y al director general de la Policía por Tecnove](https://corrupcionpolicial.com/caso/hazte-oir-denuncia-bono-director-policia-tecnove/index.md): Investigado, noticia del 2026-12-22
+- [Fiscalía pide 3,5 años a un agente de la Urbana por presuntas multas falsas](https://corrupcionpolicial.com/caso/fiscalia-pide-tres-anos-y-medio-a-un-agente-de-la-guardia-urbana-por-multas-falsas/index.md): Procesado / acusado, noticia del 2026-12-22
+- [Sitemap](https://corrupcionpolicial.com/sitemap.xml): todas las URL del sitio
