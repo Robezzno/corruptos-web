@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:corrupcionpolicial.com:skill:consultar-casos",
+      "displayName": "Corrupción Policial: consultar y citar casos de mala praxis policial en España",
+      "type": "application/agent-skills+md",
+      "url": "https://corrupcionpolicial.com/skills/consultar-casos/SKILL.md",
+      "description": "Cómo buscar, leer y citar la base abierta de casos de corrupción, abusos y mala praxis policial en España, con su estado procesal y la presunción de inocencia.",
+      "tags": [
+        "policía",
+        "España",
+        "corrupción",
+        "derechos humanos",
+        "datos abiertos"
+      ],
+      "representativeQueries": [
+        "Casos de torturas o malos tratos policiales en España",
+        "¿Qué casos de corrupción hay en la Guardia Civil y en qué estado judicial están?",
+        "Condenas firmes a agentes de policía en Andalucía"
+      ]
+    }
+  ]
+}

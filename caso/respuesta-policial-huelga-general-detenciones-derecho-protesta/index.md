@@ -1,0 +1,64 @@
+# La respuesta policial a la huelga general deja más de cien detenidos y cuatro en prisión provisional
+
+> Estado procesal: **Investigado**. Un juzgado investiga los hechos. No hay acusación formal ni juicio: rige la presunción de inocencia. Mientras no haya condena firme, los hechos son presuntos.
+
+- Ficha: https://corrupcionpolicial.com/caso/respuesta-policial-huelga-general-detenciones-derecho-protesta/
+- Fecha de los hechos: 2026-11-18
+- Fecha de la noticia: 2026-11-19
+- Publicado aquí: 2026-11-26
+- Cuerpo: Policía Nacional
+- Conducta: Detenciones y registros ilegales, Abusos con la ley mordaza
+- Lugar: Castellón, Comunidad Valenciana
+- Órgano judicial: Juez competente
+
+## Resumen
+
+La huelga general del pasado miércoles se saldó con más de un centenar de detenciones en todo el país y cuatro personas en prisión provisional, acusadas de atentado, lesiones y desórdenes públicos. Organizaciones de derechos humanos y el colectivo Alerta Solidària denuncian cargas policiales abusivas y el uso de la figura de los desórdenes para limitar el derecho a la protesta. El caso de un manifestante detenido en Castellón tras una protesta frente a un supermercado Carrefour concentra las críticas: su defensa asegura que las imágenes no muestran ninguna agresión.
+
+## Cronología procesal
+
+- 2026-11-19: Solo consta la noticia de esta fecha. No hemos comprobado novedades posteriores.
+
+## Relato
+
+La huelga general convocada el pasado miércoles movilizó a cientos de miles de trabajadores en toda España, pero también estuvo atravesada por una respuesta policial que organizaciones de derechos humanos califican de abusiva y extrema. Según la información publicada por infoLibre, a las cargas policiales denunciadas se suman más de un centenar de detenciones en todo el país. El balance, hasta la fecha de publicación, es que cuatro de las personas detenidas han ingresado en prisión provisional. Sobre ellas pesan acusaciones de atentado a la autoridad, lesiones y desórdenes públicos. Uno de los casos que ha concentrado todas las miradas es el de un hombre detenido en Castellón. Tras la marcha unitaria en la ciudad, un grupo de manifestantes decidió colocar pegatinas en las puertas de un supermercado Carrefour, señalado por el movimiento Boicot, Desinversiones y Sanciones (BDS). La policía intervino en ese preciso instante e identificó a los activistas que allí se concentraban. Una de ellas quedó bloqueada entre el cordón policial y la entrada del establecimiento, según se puede observar en las imágenes que circulan por redes sociales. Es entonces cuando los manifestantes se dirigieron a los agentes para recriminarles su actitud. Entre ellos estaba el detenido. La policía decidió cargar y se llevó al manifestante, según relatan a infoLibre desde el colectivo Alerta Solidària, cuyo equipo ha asumido la defensa del ahora encarcelado. «En el atestado se le imputan atentado a la autoridad, desórdenes y lesiones, pero en las imágenes no se ve ninguna agresión hacia el policía», sostienen desde el colectivo.
+
+El estado procesal del caso se encuentra en fase de instrucción. El detenido en Castellón permanece en prisión provisional, una medida acordada por el juez competente a instancias de la imputación policial. Los delitos que se le atribuyen en el atestado son atentado contra la autoridad (artículo 550 del Código Penal), desórdenes públicos (artículo 557) y lesiones (artículo 147). No consta que la defensa haya presentado recurso contra la prisión provisional, ni que la institución policial haya emitido un comunicado oficial sobre las circunstancias concretas de la detención. Tampoco consta la identidad del detenido, que no ha trascendido públicamente. La investigación judicial se basa, por ahora, en el relato del atestado policial, sin que se haya producido un contraste público con las imágenes que, según Alerta Solidària, contradicen la acusación de agresión. La presunción de inocencia, por tanto, ampara al investigado mientras no exista sentencia firme.
+
+Los derechos fundamentales en juego son múltiples. El artículo 21 de la Constitución reconoce el derecho de reunión pacífica, y el artículo 20 la libertad de expresión. El artículo 17 protege la libertad personal frente a detenciones arbitrarias, y el artículo 24 consagra la tutela judicial efectiva y la presunción de inocencia. En el plano internacional, el Convenio Europeo de Derechos Humanos (CEDH) garantiza la libertad de reunión (artículo 11) y la libertad de expresión (artículo 10), así como el derecho a un proceso equitativo (artículo 6). La prisión provisional, según el artículo 502 de la Ley de Enjuiciamiento Criminal, solo puede acordarse cuando exista riesgo de fuga, destrucción de pruebas o reiteración delictiva, y debe ser excepcional y proporcional. La imputación de atentado contra la autoridad, delito castigado con penas de prisión de uno a tres años, exige acreditar una agresión física o una resistencia grave, no meramente una recriminación verbal o una actitud de protesta. Las cargas policiales, si se producen sin proporcionalidad, pueden vulnerar el artículo 15 de la Constitución (integridad física) y el artículo 3 del CEDH, que prohíbe la tortura y los tratos inhumanos o degradantes.
+
+Este caso no es aislado. La reforma del Código Penal de 2015 amplió el tipo de desórdenes públicos (artículo 557.2) para castigar con penas de hasta cinco años de prisión a quienes actúen en grupo y obstaculicen vías públicas, incluso sin violencia. Desde entonces, organizaciones como Amnistía Internacional y el Defensor del Pueblo han advertido de que esta figura se utiliza como cajón de sastre para criminalizar la protesta social. Los informes de Amnistía Internacional sobre España han documentado un uso desproporcionado de la fuerza en manifestaciones y una falta de investigación efectiva de las cargas policiales. El Tribunal Europeo de Derechos Humanos, en su jurisprudencia sobre el uso de la fuerza en manifestaciones (casos como 'Kudrevicius c. Lituania' o 'Güven c. Turquía'), exige que las autoridades justifiquen la necesidad y proporcionalidad de cada intervención. En España, el Defensor del Pueblo ha señalado en varias ocasiones la ausencia de protocolos claros para identificar a los agentes que participan en cargas, lo que dificulta cualquier investigación posterior.
+
+Los fallos institucionales son evidentes. La institución policial no ha abierto, hasta la fecha, una investigación interna sobre las cargas denunciadas ni sobre la detención del manifestante de Castellón. La Inspección de Servicios y Asuntos Internos no se ha pronunciado públicamente. La Fiscalía tampoco ha actuado de oficio para investigar posibles excesos policiales, a pesar de las imágenes difundidas. La prisión provisional se presenta, en este contexto, como un castigo anticipado que vulnera la presunción de inocencia y el derecho a la libertad. El control interno de los cuerpos policiales en España sigue siendo estructuralmente débil: las investigaciones por abuso policial rara vez prosperan, y cuando lo hacen, las sanciones son menores o prescriben. La impunidad no es una excepción, sino un patrón que organismos internacionales llevan años documentando.
+
+La versión oficial se limita, por ahora, al contenido del atestado policial. En él se imputan atentado, desórdenes y lesiones al detenido. No consta que los agentes hayan aportado pruebas materiales de la agresión, más allá de su propio testimonio. La defensa, ejercida por Alerta Solidària, sostiene que las imágenes difundidas no muestran ninguna agresión hacia el policía y que la detención se produjo en el contexto de una recriminación verbal. No consta que el sindicato policial mayoritario haya defendido públicamente la actuación de los agentes implicados, ni que el cuerpo haya aclarado por qué se decidió cargar contra los manifestantes que protestaban por el bloqueo de una activista. La ausencia de una versión institucional detallada impide contrastar el relato policial con los hechos filmados.
+
+El marco normativo aplicable incluye los artículos 550, 557 y 558 del Código Penal, así como los artículos 502 a 519 de la Ley de Enjuiciamiento Criminal sobre prisión provisional. La jurisprudencia del Tribunal Constitucional exige que la prisión provisional sea excepcional y esté motivada en razones concretas, no en la gravedad abstracta del delito. El Tribunal Europeo de Derechos Humanos ha condenado a España en varias ocasiones por vulnerar el derecho a la libertad de expresión y reunión, y ha establecido que las restricciones a la protesta deben ser proporcionadas y no disuasorias. Informes del Comité para la Prevención de la Tortura (CPT) del Consejo de Europa han recomendado a España mejorar la identificación de los agentes en manifestaciones y garantizar investigaciones independientes. La Directiva (UE) 2016/343 refuerza la presunción de inocencia y limita el uso de la prisión provisional.
+
+La reacción social no se ha hecho esperar. Colectivos como Alerta Solidària, BDS y diversas organizaciones de derechos humanos han denunciado la deriva represiva. Sindicatos y partidos políticos de izquierda han exigido la puesta en libertad de los cuatro encarcelados y la apertura de una investigación independiente sobre las cargas. Abogados defensores advierten de que la figura de los desórdenes públicos se está utilizando para desincentivar la participación en protestas. La huelga general, convocada por motivos laborales, ha derivado en un debate sobre el derecho a la protesta y los límites del poder policial. Mientras tanto, los cuatro detenidos en prisión provisional esperan una instrucción que, según los críticos, se apoya en un atestado policial que las imágenes contradicen. La falta de rendición de cuentas de los cuerpos de seguridad sigue siendo una asignatura pendiente en la democracia española.
+
+## Qué dice la defensa
+
+La defensa, ejercida por Alerta Solidària, sostiene que en las imágenes no se ve ninguna agresión hacia el policía y que la detención se produjo en el contexto de una recriminación verbal.
+
+## Análisis (valoración editorial)
+
+La narrativa oficial sostiene que nos encontramos ante una respuesta proporcionada a actos de desórdenes y atentado. Sin embargo, el atestado se tambalea cuando las imágenes —difundidas por redes sociales y citadas por la defensa— no muestran agresión alguna. La imputación de atentado contra la autoridad exige una conducta violenta o de resistencia grave; recriminar verbalmente a un agente no constituye delito. La prisión provisional por estos hechos, lejos de ser una medida cautelar excepcional, se convierte en una pena anticipada que vulnera el artículo 24 de la Constitución y el artículo 6 del CEDH. El uso del artículo 557 del Código Penal como instrumento para criminalizar la protesta pacífica es una deriva autoritaria que organismos internacionales llevan años señalando.
+
+La institución policial no ha investigado sus propias cargas. Asuntos Internos permanece en silencio, y la Fiscalía no ha actuado de oficio a pesar de la evidencia videográfica. Este patrón de impunidad no es nuevo: cada manifestación relevante en España deja un reguero de detenciones y cargas que rara vez se traducen en responsabilidades. La ausencia de identificación de los agentes que participan en cargas impide cualquier investigación efectiva, como ha denunciado el Defensor del Pueblo. La democracia exige que quien vigila a los ciudadanos sea a su vez vigilado. Sin control interno real, sin investigación independiente y sin consecuencias jurídicas para los excesos, la impunidad policial se consolida como una característica estructural del sistema.
+
+Exigimos responsabilidad institucional explícita: la apertura de una investigación independiente sobre las cargas del pasado miércoles, la revisión de la prisión provisional de los cuatro detenidos y la reforma de la figura de los desórdenes públicos para evitar su uso contra la protesta social. Mientras el Estado no rinda cuentas por sus excesos, el derecho a la protesta seguirá siendo un derecho de papel.
+
+## Fuentes
+
+- [infolibre.es](https://www.infolibre.es/politica/deriva-represiva-activistas-utiliza-figura-desordenes-limitar-derecho-protesta_1_2240329.html)
+
+El texto se redacta a partir de las fuentes citadas; los hechos se atribuyen a ellas y a las resoluciones que mencionan.
+
+## Cómo citar
+
+«La respuesta policial a la huelga general deja más de cien detenidos y cuatro en prisión provisional». Corrupción Policial, https://corrupcionpolicial.com/caso/respuesta-policial-huelga-general-detenciones-derecho-protesta/ (estado procesal: investigado).
+
+---
+
+Página: https://corrupcionpolicial.com/caso/respuesta-policial-huelga-general-detenciones-derecho-protesta/ · Editor: Corrupción Policial · Textos CC BY-SA 4.0, datos CC BY 4.0 · Guía para asistentes de IA: https://corrupcionpolicial.com/llms.txt

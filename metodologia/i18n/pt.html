@@ -1,0 +1,102 @@
+
+    <h1>Metodologia</h1>
+    <p class="pg-lead">Um site que documenta abusos policiais tem de poder mostrar como trabalha. Aqui explicamos o que publicamos, de onde vem, quem o escreve, como o verificamos e como se corrige quando nos enganamos.</p>
+    <figure class="pg-figura"><img src="/graficos/expedientes.webp" width="1280" height="720" alt="Ilustração: uma pilha de processos judiciais atados com uma fita vermelha" decoding="async"></figure>
+
+    <nav class="pg-toc" aria-label="Nesta página">
+      <p class="pg-toc-title">Nesta página</p>
+      <ol>
+        <li><a href="#criterio">O que documentamos e o que não documentamos</a></li>
+        <li><a href="#fuentes">De onde vêm os casos</a></li>
+        <li><a href="#redaccion">Como são redigidos: IA e controlos automáticos</a></li>
+        <li><a href="#estados">Estados processuais</a></li>
+        <li><a href="#cobertura">O que os números não dizem</a></li>
+        <li><a href="#nombres">Nomes e dados pessoais</a></li>
+        <li><a href="#correcciones">Correções e direito de retificação</a></li>
+        <li><a href="#datos">Dados abertos</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="criterio">O que documentamos e o que não documentamos</h2>
+    <p>Documentamos casos ocorridos em Espanha em que <strong>um agente ou uma força policial é o sujeito</strong> de uma conduta alegadamente ilegal, abusiva ou irregular: torturas e maus-tratos, uso excessivo da força, mortes sob custódia, violência sexual, racismo, corrupção e suborno, colaboração com redes criminosas, falsificação, detenções ilegais, abusos sancionatórios, revelação de segredos, assédio interno e outras condutas semelhantes. Incluem-se todas as forças: Guardia Civil, Policía Nacional, Mossos d'Esquadra, Ertzaintza, Policía Foral e polícias locais.</p>
+    <p>Não documentamos:</p>
+    <ul>
+      <li>Atuações policiais corretas, operações ou detenções em que a polícia faz o seu trabalho.</li>
+      <li>Casos em que o agente é a vítima.</li>
+      <li>Factos ocorridos fora de Espanha.</li>
+      <li>Rumores, acusações sem fonte identificável ou publicações nas redes sociais que não tenhamos conseguido confirmar.</li>
+    </ul>
+    <p>O que nos interessa não é o escândalo isolado, mas o <strong>padrão</strong>: que condutas se repetem, em que forças e lugares, o que acontece depois com cada caso e quantos ficam sem resposta.</p>
+
+    <h2 id="fuentes">De onde vêm os casos</h2>
+    <ul>
+      <li><strong>Imprensa.</strong> A maioria dos casos parte de notícias publicadas. Cada ficha liga ao <strong>URL do meio de comunicação original</strong> que a publicou, não a agregadores nem redirecionadores, para que qualquer pessoa possa verificar a fonte.</li>
+      <li><strong>Decisões judiciais.</strong> Sentenças e despachos (autos) publicados (por exemplo, no motor de busca do Consejo General del Poder Judicial) e acórdãos do Tribunal Europeu dos Direitos Humanos. São a fonte preferencial para determinar o estado processual de um caso.</li>
+      <li><strong>Relatórios institucionais e de organizações</strong> (Defensor del Pueblo, Comité Europeu para a Prevenção da Tortura, organizações de direitos humanos), que usamos sobretudo para o contexto.</li>
+      <li><strong>Avisos de leitores</strong> através da <a href="/denuncia/">página de denúncia</a>. Um aviso é um indício, nunca uma publicação: só se publica o que podemos verificar com outra fonte.</li>
+    </ul>
+    <p>Um mesmo caso pode aparecer em várias notícias. Agrupamo-las numa única ficha e mostramos, no máximo, cinco fontes principais.</p>
+
+    <h2 id="redaccion">Como são redigidos: IA e controlos automáticos</h2>
+    <p>Preferimos dizê-lo com clareza: <strong>o primeiro rascunho de cada ficha é redigido por um modelo de inteligência artificial</strong> a partir do texto completo da notícia de origem. Fazemo-lo assim porque o volume de casos é impossível de abarcar à mão para um projeto pequeno. O processo é este:</p>
+    <ol>
+      <li><strong>Seleção.</strong> Um filtro descarta o que não cumpre o critério editorial (por exemplo, notícias em que a polícia atua corretamente).</li>
+      <li><strong>Rascunho.</strong> A IA redige com instruções estritas: estado processual exato, atribuição de cada facto grave («segundo o despacho», «segundo a denúncia»), presunção de inocência e a versão da defesa ou da força policial quando exista.</li>
+      <li><strong>Auditoria.</strong> Uma segunda revisão automática compara o rascunho com a fonte e assinala afirmações sem fundamento, estados processuais duvidosos ou dados pessoais que não deveriam aparecer.</li>
+      <li><strong>Publicação com aviso.</strong> Desde 26 de novembro de 2026 a publicação é automática: nenhuma pessoa revê cada ficha antes de ela sair. O que a auditoria descarta com clareza não se publica. O que deixa dúvidas e o que não foi possível redigir a partir do texto completo da notícia publica-se com um aviso visível na própria ficha e com os factos como alegados.</li>
+    </ol>
+    <p>As instruções de redação e a auditoria automática verificam, entre outras coisas, que existe uma fonte fiável e identificável, que o facto consta de uma decisão judicial, de um comunicado oficial ou de uma denúncia formal com atribuição clara, que o estado processual é o último conhecido, que não aparecem dados de vítimas protegidas nem de menores e que nenhum agente é identificado pelo nome sem condenação transitada em julgado. A lista completa está em <a href="/denuncia/#verificacion">como verificamos</a>. São controlos automáticos e podem falhar: uma ficha pode conter erros que ninguém detetou ainda.</p>
+    <p>A IA pode enganar-se, e nós também. Por isso existe a <a href="#correcciones">política de correções</a>.</p>
+
+    <h2 id="estados">Estados processuais</h2>
+    <p>Cada caso mostra o seu estado processual com a terminologia da Ley de Enjuiciamiento Criminal (LECrim, o Código de Processo Penal espanhol). <strong>Toda a pessoa é inocente enquanto não existir uma sentença condenatória transitada em julgado</strong> (art. 24.2 da Constitución), e as etiquetas foram concebidas para que isso se veja.</p>
+    <dl class="pg-defs">
+      <dt>Investigado</dt>
+      <dd>Um tribunal está a instruir diligências sobre os factos e a pessoa figura como investigada. Não significa que tenha cometido um crime: significa que se está a verificar.</dd>
+      <dt>Pronunciado / acusado</dt>
+      <dd>O juiz proferiu despacho de pronúncia (auto de procesamiento) ou foi aberto julgamento oral com uma acusação formal. Ainda não há julgamento nem sentença.</dd>
+      <dt>Condenado (não transitado)</dt>
+      <dd>Existe uma sentença condenatória, mas pode ser objeto de recurso ou já foi recorrida. Pode ser confirmada, reduzida ou anulada por um tribunal superior. A presunção de inocência mantém-se.</dd>
+      <dt class="pg-firme">Condenação transitada em julgado</dt>
+      <dd>Sentença condenatória da qual já não cabe recurso ordinário. Só neste estado afirmamos os factos sem «alegado».</dd>
+      <dt>Absolvido</dt>
+      <dd>Um tribunal proferiu sentença absolutória. Se o caso estava no site, o desfecho é colocado no topo da ficha, não no rodapé.</dd>
+      <dt>Arquivado</dt>
+      <dd>O tribunal decretou o arquivamento (provisório ou definitivo) da causa. Um arquivamento provisório permite reabri-la se surgirem novos indícios.</dd>
+      <dt>Indultado</dt>
+      <dd>Após uma condenação, o Governo concedeu um indulto total ou parcial da pena. O indulto não apaga a condenação: perdoa o seu cumprimento, no todo ou em parte.</dd>
+      <dt>Processo disciplinar</dt>
+      <dd>Via administrativa interna da força policial, paralela à penal e distinta dela. Uma sanção disciplinar não é uma condenação penal.</dd>
+      <dt>Sem novidades conhecidas</dt>
+      <dd>Casos em estado «investigado» ou «pronunciado» dos quais <strong>não conhecemos nenhum marco novo há mais de 18 meses</strong>. Não quer dizer que o caso continue aberto nem que esteja encerrado: quer dizer que não encontrámos informação. Mostramos a data da última verificação. Se souber como terminou, <a href="/denuncia/">conte-nos</a>.</dd>
+    </dl>
+
+    <h2 id="cobertura">O que os números não dizem</h2>
+    <blockquote>Estes números refletem os casos que conseguimos documentar a partir de fontes públicas, não a frequência real das condutas. As forças e os territórios com mais imprensa local aparecem mais. Não comparamos «taxas de corrupção» entre forças nem regiões. O que mostramos é o que aconteceu nos casos que vieram a público e quanto tempo demoraram, ou não, a resolver-se.</blockquote>
+    <p>Além disso, o arquivo cresce pela incorporação de casos antigos, não necessariamente porque haja mais casos: as contagens por ano não indicam qualquer tendência. E a violência que nunca chega a julgamento nem à imprensa fica, por definição, fora destes dados.</p>
+
+    <h2 id="nombres">Nomes e dados pessoais</h2>
+    <ul>
+      <li><strong>Não publicamos o nome de um agente</strong> salvo se houver condenação transitada em julgado e relevância pública (por exemplo, um alto cargo). Nos restantes casos usamos o cargo, a força e o município: «um agente da Policía Local de…».</li>
+      <li>Não publicamos dados que permitam identificar vítimas menores de idade nem vítimas de violência sexual.</li>
+      <li>Não publicamos fotografias de agentes identificáveis sem fonte e direito de utilização, nem fotografias dos factos. As imagens das fichas são ilustrações geradas por computador e indicam-no na legenda.</li>
+      <li>Nunca publicamos dados das pessoas que nos enviam avisos.</li>
+    </ul>
+
+    <h2 id="correcciones">Correções e direito de retificação</h2>
+    <p>Se uma ficha contém um erro, está desatualizada ou o caso terminou em absolvição ou arquivamento, queremos sabê-lo.</p>
+    <ul>
+      <li>Escreva-nos para <a href="mailto:contacto@corrupcionpolicial.com">contacto@corrupcionpolicial.com</a> indicando o endereço da ficha, o que está incorreto e, se possível, um documento ou ligação que o comprove.</li>
+      <li><strong>Respondemos no prazo máximo de 72 horas.</strong></li>
+      <li>As correções tornam-se visíveis na própria ficha, com a data. Um desfecho favorável à pessoa investigada (absolvição, arquivamento) é colocado no topo, não no fim. Os casos não se apagam: atualizam-se.</li>
+      <li>Quem se considerar visado por uma informação inexata que o prejudique pode exercer o <strong>direito de retificação</strong> regulado na <a href="https://www.boe.es/eli/es/lo/1984/03/26/2/con">Ley Orgánica 2/1984</a>. A lei fixa um prazo de sete dias naturais desde a publicação para enviar o escrito ao diretor do meio; nós atendemos também os pedidos que cheguem depois.</li>
+    </ul>
+
+    <h2 id="datos">Dados abertos</h2>
+    <p>O conjunto de casos pode ser descarregado em <a href="/datos/">/datos/</a> (CSV e JSON) com o seu dicionário de campos, sob licença <a href="https://creativecommons.org/licenses/by/4.0/deed.es">Creative Commons Atribuição 4.0 (CC BY 4.0)</a>: pode reutilizá-los para qualquer fim, incluindo jornalístico ou académico, citando a fonte. Os dados trazem as mesmas advertências de cobertura que esta página.</p>
+
+    <h2 id="privacidad">Privacidade de quem nos lê</h2>
+    <p>Não usamos cookies nem publicidade, nem partilhamos dados com terceiros. Contamos as visitas com o <a href="https://www.goatcounter.com/">GoatCounter</a> alojado no nosso próprio equipamento: regista a página visualizada, o idioma, o navegador e o sistema, o tamanho do ecrã, o país ou a comunidade aproximados e o site de proveniência. Contamos também, de forma agregada, como o site é utilizado (até onde se lê, quanto tempo, o que se pesquisa ou filtra, que fontes se consultam, o que se descarrega ou partilha) para saber o que é útil. Nada disso guarda o seu endereço IP, lhe atribui um identificador ou permite seguir-lhe o rasto entre visitas. Se o seu navegador bloquear o contador, o site funciona na mesma.</p>
+
+    <p class="pg-revision">Última revisão desta página: 28/11/2026.</p>
+  
